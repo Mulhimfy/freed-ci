@@ -1,0 +1,76 @@
+name: Google Play
+
+# Runs the private Mulhimfy/freed repo's Play pipeline (scripts/play.mjs + the signed bundle
+# action) on this public runner. The source is checked out with a read-only deploy key and is
+# never copied here. Signs in to Google keylessly (GitHub OIDC → Workload Identity Federation →
+# the play-api service account), so no Google key exists anywhere.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'check = connection + releases · listing = texts + graphics · bundle = build + upload the .aab · all = both · promote = copy the newest release from "from" to "track" · notes = add release notes to "track" · datasafety = upload the Data safety form'
+        type: choice
+        options: [check, listing, bundle, all, promote, notes, datasafety]
+        default: check
+      track:
+        description: Release track for the bundle (or the promote target)
+        type: choice
+        options: [internal, alpha, beta, production]
+        default: internal
+      from:
+        description: Track to promote from
+        type: choice
+        options: [internal, alpha, beta, production]
+        default: internal
+      ref:
+        description: Branch, tag or commit of Mulhimfy/freed to build
+        default: main
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency: google-play
+
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Mulhimfy/freed
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.FREED_DEPLOY_KEY }}
+          persist-credentials: false
+      - name: Source
+        run: git log -1 --format='Mulhimfy/freed %h %s'
+      - uses: ./.github/actions/play-bundle
+        if: inputs.action == 'bundle' || inputs.action == 'all'
+        with:
+          keystore-b64: ${{ secrets.FREED_UPLOAD_KEYSTORE_B64 }}
+          store-password: ${{ secrets.FREED_UPLOAD_STORE_PASSWORD }}
+          key-alias: ${{ secrets.FREED_UPLOAD_KEY_ALIAS }}
+          key-password: ${{ secrets.FREED_UPLOAD_KEY_PASSWORD }}
+      - name: Bundle details
+        if: inputs.action == 'bundle' || inputs.action == 'all'
+        run: |
+          ls -la android/app/build/outputs/bundle/release/
+          sha256sum android/app/build/outputs/bundle/release/app-release.aab
+      - uses: google-github-actions/auth@v2
+        id: gcp
+        with:
+          workload_identity_provider: projects/897971838089/locations/global/workloadIdentityPools/github/providers/freed
+          service_account: play-api@project-c649043d-4bc1-42f8-9b8.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Publish (${{ inputs.action }})
+        run: node scripts/play.mjs ${{ inputs.action }}
+        env:
+          PLAY_TOKEN: ${{ steps.gcp.outputs.access_token }}
+          PLAY_TRACK: ${{ inputs.track }}
+          PLAY_FROM: ${{ inputs.from }}
+          PLAY_AAB: android/app/build/outputs/bundle/release/app-release.aab
