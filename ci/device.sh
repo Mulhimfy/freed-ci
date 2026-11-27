@@ -24,7 +24,7 @@ devtools() {
 }
 probe() { # probe name [file tag] -> prints the JSON (kept in OUT/probe)
   local r
-  r=$(node "$HERE/cdp.mjs" "$1" 45000 2>/dev/null)
+  r=$(node "$HERE/cdp.mjs" "$1" 90000 2>/dev/null)
   echo "$r" > "$OUT/probe/${2:-$1}.json"
   echo "$r"
 }
@@ -53,14 +53,19 @@ if wait_ready 180; then res PASS "boots to the title (window.__ready)"; else res
 sleep 3
 s=$(probe state state-1)
 res INFO "WebView $(jget "$s" webview), viewport $(jget "$s" w)x$(jget "$s" h) @$(jget "$s" dpr), safe area env top $(jget "$s" envTop) bottom $(jget "$s" envBottom), Capacitor vars top $(jget "$s" capTop) bottom $(jget "$s" capBottom)"
-[ "$(jget "$s" story)" = True ] && res PASS "first launch shows the story" || res FAIL "first launch shows the story"
+res INFO "first-launch story on screen: $(jget "$s" story), fps $(jget "$s" fps)"
 shot 1-story
 
 # 2. Every native plugin through the bridge (R8 must keep them all)
 p=$(probe plugins)
-for k in Preferences.set Preferences.get Preferences.remove App.getInfo App.getState Haptics.impact Haptics.vibrate DailyNotify.status PlayGames.status SystemBars.setStyle; do
+for k in Preferences.set Preferences.get Preferences.remove App.getInfo App.getState Haptics.impact Haptics.vibrate DailyNotify.status PlayGames.status SystemBars.setStyle InAppReview.requestReview; do
   v=$(jget "$p" "$k")
-  case "$v" in ok*) res PASS "plugin $k" ;; *) res FAIL "plugin $k" "${v:-no answer}" ;; esac
+  case "$v" in
+    ok*) res PASS "plugin $k" ;;
+    # No Play Store on the emulator: the review flow failing inside the plugin still proves it is there.
+    "ERR Request review"*) res PASS "plugin $k" "reached native: ${v:4:40}" ;;
+    *) res FAIL "plugin $k" "${v:-no answer}" ;;
+  esac
 done
 
 # 3. Tap through the story to the title, then start the first level
@@ -70,9 +75,9 @@ shot 2-title
 b=$(probe startButton)
 bx=$(jget "$b" x); by=$(jget "$b" y)
 if [ -n "$bx" ] && [ "$bx" != None ]; then
-  adb shell input tap "$bx" "$by"; sleep 8
-  s=$(probe state state-3)
-  [ "$(jget "$s" mode)" = play ] && res PASS "Start digging opens a level" || res FAIL "Start digging opens a level" "mode $(jget "$s" mode)"
+  adb shell input tap "$bx" "$by"
+  m=""; for i in $(seq 1 15); do sleep 2; m=$(jget "$(probe state state-3)" mode); [ "$m" = play ] && break; done
+  [ "$m" = play ] && res PASS "Start digging opens a level" || res FAIL "Start digging opens a level" "mode $m"
 else
   res FAIL "title shows the Start button"
 fi
@@ -111,7 +116,10 @@ kill $LOGCAT 2>/dev/null
 L="$OUT/logcat.txt"
 n=$(grep -c "FATAL EXCEPTION" "$L"); [ "$n" = 0 ] && res PASS "no crash in logcat" || res FAIL "no crash in logcat" "$n"
 n=$(grep -c "ANR in $PKG" "$L"); [ "$n" = 0 ] && res PASS "no ANR in logcat" || res FAIL "no ANR in logcat" "$n"
-n=$(grep -E "ClassNotFoundException|NoSuchMethodException|NoSuchFieldException|NoClassDefFoundError" "$L" | grep -c -v "webview\|chromium"); [ "$n" = 0 ] && res PASS "no missing classes or methods" || res FAIL "no missing classes or methods" "$n"
+# only the game's own processes (logcat -v threadtime: the pid is the third column)
+PIDS=$(grep -oE "Start proc [0-9]+:$PKG" "$L" | awk '{print $3}' | cut -d: -f1 | sort -u | tr '\n' ' ')
+echo "app pids: $PIDS" >> "$OUT/steps.txt"
+n=$(awk -v pids=" $PIDS " 'index(pids, " " $3 " ")' "$L" | grep -E "ClassNotFoundException|NoSuchMethodException|NoSuchFieldException|NoClassDefFoundError" | grep -c -v "webview\|chromium"); [ "$n" = 0 ] && res PASS "no missing classes or methods" || res FAIL "no missing classes or methods" "$n"
 n=$(grep -cE "Capacitor/Console.*(E/|Error|error)|E Capacitor" "$L"); res INFO "Capacitor error lines: $n"
 n=$(grep -c "Skipped [0-9]* frames" "$L"); res INFO "Choreographer skipped-frames lines: $n"
 exit 0

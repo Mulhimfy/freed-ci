@@ -17,7 +17,7 @@ gh workflow run play.yml -R Mulhimfy/freed-ci -f action=promote -f from=alpha -f
 
 `device-test.yml` (input `ref`: branch, tag or full commit of the game repo) runs the web checks (typecheck,
 unit tests, production build, headless-Chrome smoke test) and installs the release APK, built with R8 as in
-the store build, on Android emulators (API 30 and 35): boot, every native plugin through the bridge,
+the store build, on Android emulators (API 34 and 35): boot, every native plugin through the bridge,
 pause / resume / back, a restart keeping the save, launch-to-first-frame times and a logcat scan
 (`ci/device.sh`, probes in `ci/cdp.mjs`). The public page shows PASS / FAIL / INFO lines only; logs and
 screenshots are uploaded encrypted with the `ARTIFACT_KEY` secret.

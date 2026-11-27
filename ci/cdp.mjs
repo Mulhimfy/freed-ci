@@ -42,6 +42,7 @@ const PROBES = {
     await t('DailyNotify.status', 'DailyNotify', 'status');
     await t('PlayGames.status', 'PlayGames', 'status');
     await t('SystemBars.setStyle', 'SystemBars', 'setStyle', { style: 'DARK' });
+    await t('InAppReview.requestReview', 'InAppReview', 'requestReview');
     return out;
   })()`,
 

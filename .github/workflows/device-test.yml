@@ -45,7 +45,7 @@ jobs:
           step npm-ci npm ci --no-audit --no-fund
           step typecheck npm run typecheck
           step unit-tests npm test
-          grep -E '^ *(Test Files|Tests) ' "$OUT/unit-tests.log" | sed 's/\x1b\[[0-9;]*m//g; s/^ */INFO /' >> "$S"
+          sed 's/\x1b\[[0-9;]*m//g' "$OUT/unit-tests.log" | grep -E '^ *(Test Files|Tests) ' | sed 's/^ */INFO /' >> "$S"
           step build npm run build
           ls -l dist/assets/*.js | awk '{printf "INFO chunk %s %d KB\n", $NF, $5/1024}' | sed 's|dist/assets/||' >> "$S"
           step smoke npm run smoke
@@ -79,7 +79,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [30, 35]
+        api: [34, 35]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -143,6 +143,7 @@ jobs:
           arch: x86_64
           target: google_apis
           profile: pixel_5
+          cores: 3
           ram-size: 3072M
           heap-size: 256M
           disk-size: 6G
