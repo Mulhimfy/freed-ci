@@ -1,0 +1,171 @@
+# FREED checks before a release: the web tests (typecheck, unit tests, production build, headless-Chrome
+# smoke test) and the release APK on Android emulators (boot, every native plugin through the bridge,
+# pause / resume / back, restart keeps the save, start-up times, logcat). Workflows only: the game source is
+# checked out at run time with the read-only deploy key and never copied here. Logs, screenshots and
+# probe output are encrypted with ARTIFACT_KEY before upload; the public page shows PASS / FAIL / INFO lines.
+name: Device test
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch, tag or full commit of Mulhimfy/freed
+        default: main
+permissions:
+  contents: read
+concurrency:
+  group: device-test-${{ inputs.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Mulhimfy/freed
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.FREED_DEPLOY_KEY }}
+          persist-credentials: false
+          path: app
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Typecheck, unit tests, build, smoke test
+        run: |
+          set +e +o pipefail
+          OUT="$RUNNER_TEMP/out"; mkdir -p "$OUT"; S="$OUT/summary.txt"
+          export CHROME=/usr/bin/google-chrome
+          cd app
+          git log -1 --format='INFO commit %h' >> "$S"
+          step() { # name, command...
+            local n=$1; shift
+            if "$@" > "$OUT/$n.log" 2>&1; then echo "PASS $n" >> "$S"; else echo "FAIL $n" >> "$S"; fi
+          }
+          step npm-ci npm ci --no-audit --no-fund
+          step typecheck npm run typecheck
+          step unit-tests npm test
+          grep -E '^ *(Test Files|Tests) ' "$OUT/unit-tests.log" | sed 's/\x1b\[[0-9;]*m//g; s/^ */INFO /' >> "$S"
+          step build npm run build
+          ls -l dist/assets/*.js | awk '{printf "INFO chunk %s %d KB\n", $NF, $5/1024}' | sed 's|dist/assets/||' >> "$S"
+          step smoke npm run smoke
+          grep -cE '^✓' "$OUT/smoke.log" | sed 's/^/INFO smoke checks passed: /' >> "$S"
+          grep -cE '^✗' "$OUT/smoke.log" | sed 's/^/INFO smoke checks failed: /' >> "$S"
+          cat "$S"
+      - name: Results
+        if: always()
+        run: |
+          { echo '```'; grep -E '^(PASS|FAIL|INFO) ' "$RUNNER_TEMP/out/summary.txt" | cut -c1-120; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          ! grep -q '^FAIL' "$RUNNER_TEMP/out/summary.txt"
+      - name: Seal the outputs
+        if: always()
+        env:
+          ARTIFACT_KEY: ${{ secrets.ARTIFACT_KEY }}
+        run: |
+          mkdir -p sealed
+          tar czf "$RUNNER_TEMP/out.tgz" -C "$RUNNER_TEMP" out
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:ARTIFACT_KEY -in "$RUNNER_TEMP/out.tgz" -out sealed/out.tgz.sealed
+          rm -rf "$RUNNER_TEMP/out" "$RUNNER_TEMP/out.tgz" app
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sealed-web
+          path: sealed/out.tgz.sealed
+          retention-days: 3
+
+  device:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [30, 35]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Mulhimfy/freed
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.FREED_DEPLOY_KEY }}
+          persist-credentials: false
+          path: app
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Build the release APK (R8 as in the store build, signed with the debug key)
+        run: |
+          set +e +o pipefail
+          OUT="$RUNNER_TEMP/out"; mkdir -p "$OUT"
+          cd app
+          {
+            npm ci --no-audit --no-fund && npm run build && npx cap sync android
+            # Test build only: WebView debugging (the probes) and Capacitor logs in a release build.
+            node -e '
+              const fs = require("fs"); const f = "android/app/src/main/assets/capacitor.config.json";
+              const c = JSON.parse(fs.readFileSync(f, "utf8"));
+              c.android = { ...c.android, webContentsDebuggingEnabled: true, loggingBehavior: "production" };
+              fs.writeFileSync(f, JSON.stringify(c, null, 2));'
+            (cd android && chmod +x gradlew && ./gradlew assembleRelease --no-daemon -q)
+          } > "$OUT/build.log" 2>&1
+          rc=$?
+          git log -1 --format='%h' > "$OUT/commit.txt"
+          U=android/app/build/outputs/apk/release/app-release-unsigned.apk
+          BT="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
+          "$BT/zipalign" -f 4 "$U" "$RUNNER_TEMP/aligned.apk" >> "$OUT/build.log" 2>&1
+          "$BT/apksigner" sign --ks android/app/freed-debug.keystore --ks-pass pass:android --key-pass pass:android \
+            --ks-key-alias androiddebugkey --out "$RUNNER_TEMP/app.apk" "$RUNNER_TEMP/aligned.apk" >> "$OUT/build.log" 2>&1
+          {
+            echo "INFO commit $(cat "$OUT/commit.txt"), build exit $rc"
+            grep -m1 -E 'minifyEnabled' android/app/build.gradle | sed 's/^ */INFO /'
+            [ -f android/app/build/outputs/mapping/release/mapping.txt ] && echo "INFO R8 mapping written" || echo "INFO no R8 mapping (minify off)"
+            ls -l "$RUNNER_TEMP/app.apk" | awk '{printf "INFO APK %d KB\n", $5/1024}'
+            unzip -l "$RUNNER_TEMP/app.apk" 'classes*.dex' | awk '/dex$/{s+=$1; n++} END {printf "INFO dex %d KB in %d files\n", s/1024, n}'
+          } > "$OUT/build-info.txt" 2>/dev/null
+          cat "$OUT/build-info.txt"
+          test -f "$RUNNER_TEMP/app.apk"
+      - name: Free disk (the emulator needs room)
+        run: |
+          rm -rf app/node_modules app/android/app/build app/android/.gradle "$RUNNER_TEMP/aligned.apk"
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /opt/hostedtoolcache/CodeQL /usr/share/swift /usr/local/lib/android/sdk/ndk
+          df -h / | tail -1
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          profile: pixel_5
+          ram-size: 3072M
+          heap-size: 256M
+          disk-size: 6G
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          disable-animations: false
+          script: bash ci/device.sh "$RUNNER_TEMP/app.apk" "$RUNNER_TEMP/out"
+      - name: Results
+        if: always()
+        run: |
+          { echo '```'; cat "$RUNNER_TEMP/out/build-info.txt" 2>/dev/null; grep -E '^(PASS|FAIL|INFO) ' "$RUNNER_TEMP/out/summary.txt" 2>/dev/null | cut -c1-160 || echo "no summary"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          test -f "$RUNNER_TEMP/out/summary.txt" && ! grep -q '^FAIL' "$RUNNER_TEMP/out/summary.txt"
+      - name: Seal the outputs
+        if: always()
+        env:
+          ARTIFACT_KEY: ${{ secrets.ARTIFACT_KEY }}
+        run: |
+          mkdir -p sealed
+          tar czf "$RUNNER_TEMP/out.tgz" -C "$RUNNER_TEMP" out
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:ARTIFACT_KEY -in "$RUNNER_TEMP/out.tgz" -out sealed/out.tgz.sealed
+          rm -rf "$RUNNER_TEMP/out" "$RUNNER_TEMP/out.tgz" "$RUNNER_TEMP/app.apk" app
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sealed-api${{ matrix.api }}
+          path: sealed/out.tgz.sealed
+          retention-days: 3
