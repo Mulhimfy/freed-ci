@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'check = connection + releases · listing = texts + graphics · bundle = build + upload the .aab · all = both · promote = copy the newest release from "from" to "track" · notes = add release notes to "track" · datasafety = upload the Data safety form'
+        description: 'check = connection + releases · listing = texts + graphics · bundle = build + upload the .aab · all = both · release = store icon + bundle · promote = copy the newest release from "from" to "track" · notes = add release notes to "track" · datasafety = upload the Data safety form'
         type: choice
-        options: [check, listing, bundle, all, promote, notes, datasafety]
+        options: [check, listing, bundle, all, release, promote, notes, datasafety]
         default: check
       track:
         description: Release track for the bundle (or the promote target)
@@ -46,14 +46,14 @@ jobs:
       - name: Source
         run: git log -1 --format='Mulhimfy/freed %h %s'
       - uses: ./.github/actions/play-bundle
-        if: inputs.action == 'bundle' || inputs.action == 'all'
+        if: inputs.action == 'bundle' || inputs.action == 'all' || inputs.action == 'release'
         with:
           keystore-b64: ${{ secrets.FREED_UPLOAD_KEYSTORE_B64 }}
           store-password: ${{ secrets.FREED_UPLOAD_STORE_PASSWORD }}
           key-alias: ${{ secrets.FREED_UPLOAD_KEY_ALIAS }}
           key-password: ${{ secrets.FREED_UPLOAD_KEY_PASSWORD }}
       - name: Bundle details
-        if: inputs.action == 'bundle' || inputs.action == 'all'
+        if: inputs.action == 'bundle' || inputs.action == 'all' || inputs.action == 'release'
         run: |
           ls -la android/app/build/outputs/bundle/release/
           sha256sum android/app/build/outputs/bundle/release/app-release.aab
