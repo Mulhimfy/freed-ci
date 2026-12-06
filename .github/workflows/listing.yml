@@ -1,0 +1,47 @@
+name: Play listing texts
+
+# Store listing texts (title, short and full description) for any app of the developer account,
+# from listings/<package>/<locale>/ in this repo (public store copy only, nothing secret).
+# Signs in keylessly like play.yml (GitHub OIDC -> Workload Identity Federation -> play-api).
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Android package name
+        required: true
+      action:
+        description: 'check = list listing languages, change nothing · push = write listings/<package>/* and commit'
+        type: choice
+        options: [check, push]
+        default: check
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency: google-play
+
+jobs:
+  listing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: google-github-actions/auth@v2
+        id: gcp
+        with:
+          workload_identity_provider: projects/897971838089/locations/global/workloadIdentityPools/github/providers/freed
+          service_account: play-api@project-c649043d-4bc1-42f8-9b8.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Listing (${{ inputs.action }})
+        run: node tool/listing.mjs
+        env:
+          PLAY_TOKEN: ${{ steps.gcp.outputs.access_token }}
+          PACKAGE: ${{ inputs.package }}
+          ACTION: ${{ inputs.action }}
