@@ -1,0 +1,65 @@
+// Play vitals for any app of the account (Play Developer Reporting API): 28-day crash and ANR rates,
+// the open error issues (crashes, ANRs) and one sample report (stack trace) for each of the top issues.
+// Stdout (public log) gets counts only; the full text goes to $OUT/<package>.txt, sealed by the workflow.
+// Env: PLAY_TOKEN, PACKAGES (comma-separated), OUT.
+import { mkdirSync, writeFileSync } from 'node:fs';
+
+const { PLAY_TOKEN, PACKAGES, OUT = 'out' } = process.env;
+const R = 'https://playdeveloperreporting.googleapis.com/v1beta1';
+mkdirSync(OUT, { recursive: true });
+async function call(method, url, body) {
+  const res = await fetch(url, {
+    method,
+    headers: { Authorization: `Bearer ${PLAY_TOKEN}`, 'Content-Type': 'application/json' },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const text = await res.text();
+  if (!res.ok) throw new Error(`${res.status} ${text.slice(0, 300)}`);
+  return JSON.parse(text);
+}
+const day = (d) => ({ year: d.year, month: d.month, day: d.day });
+
+async function rate(pkg, set, metrics) {
+  const meta = await call('GET', `${R}/apps/${pkg}/${set}`);
+  const end = meta.freshnessInfo.freshnesses.find((f) => f.aggregationPeriod === 'DAILY').latestEndTime;
+  const endDate = new Date(Date.UTC(end.year, end.month - 1, end.day));
+  const startDate = new Date(endDate.getTime() - 86400000);
+  const s = { year: startDate.getUTCFullYear(), month: startDate.getUTCMonth() + 1, day: startDate.getUTCDate() };
+  const q = await call('POST', `${R}/apps/${pkg}/${set}:query`, {
+    timelineSpec: { aggregationPeriod: 'DAILY', startTime: { ...s, timeZone: end.timeZone }, endTime: { ...day(end), timeZone: end.timeZone } },
+    metrics,
+  });
+  const row = (q.rows ?? []).at(-1);
+  if (!row) return 'no data';
+  return row.metrics.map((m) => `${m.metric}=${m.decimalValue?.value ?? m.decimalValueConfidenceInterval?.lowerBound?.value ?? '?'}`).join(' ');
+}
+
+for (const pkg of PACKAGES.split(',').map((p) => p.trim()).filter(Boolean)) {
+  const lines = [`# ${pkg}`];
+  try {
+    lines.push('crash 28d: ' + await rate(pkg, 'crashRateMetricSet', ['crashRate28dUserWeighted', 'userPerceivedCrashRate28dUserWeighted', 'distinctUsers']));
+    lines.push('anr 28d:   ' + await rate(pkg, 'anrRateMetricSet', ['anrRate28dUserWeighted', 'userPerceivedAnrRate28dUserWeighted', 'distinctUsers']));
+  } catch (e) { lines.push('rates: ' + e.message); }
+  let issues = [];
+  try {
+    const r = await call('GET', `${R}/apps/${pkg}/errorIssues:search?pageSize=50`);
+    issues = (r.errorIssues ?? []).sort((a, b) => Number(b.distinctUsers ?? 0) - Number(a.distinctUsers ?? 0));
+  } catch (e) { lines.push('issues: ' + e.message); }
+  const crashes = issues.filter((i) => i.type === 'CRASH'), anrs = issues.filter((i) => i.type === 'APPLICATION_NOT_RESPONDING');
+  console.log(`${pkg}: ${crashes.length} crash issues, ${anrs.length} ANR issues; ${lines.slice(1, 3).join(' | ')}`);
+  lines.push(`issues: ${issues.length} (crash ${crashes.length}, anr ${anrs.length})`, '');
+  for (const [n, i] of issues.entries()) {
+    lines.push(`## ${n + 1}. ${i.type} users=${i.distinctUsers} reports=${i.errorReportCount} versions ${i.firstAppVersion?.versionCode}..${i.lastAppVersion?.versionCode} last=${i.lastErrorReportTime}`);
+    lines.push(`cause: ${i.cause}`, `location: ${i.location}`);
+    if (n < 10) {
+      try {
+        const id = i.name.split('/').pop();
+        const rep = await call('GET', `${R}/apps/${pkg}/errorReports:search?pageSize=1&filter=${encodeURIComponent(`errorIssueId = ${id}`)}`);
+        const e = rep.errorReports?.[0];
+        if (e) lines.push(`sample: versionCode ${e.appVersion?.versionCode} ${e.deviceModel?.marketingName ?? ''} Android ${e.osVersion?.apiLevel ?? ''}`, '```', (e.reportText ?? '').split('\n').slice(0, 60).join('\n'), '```');
+      } catch (e) { lines.push('sample: ' + e.message); }
+    }
+    lines.push('');
+  }
+  writeFileSync(`${OUT}/${pkg}.txt`, lines.join('\n'));
+}

@@ -1,0 +1,53 @@
+name: Play vitals
+
+# Crash and ANR rates, error issues and sample stack traces for apps of the developer account
+# (Play Developer Reporting API). The public log shows counts only; the full report is sealed
+# (AES-256, key only on the owner's server) before upload. Keyless sign-in like play.yml.
+on:
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: Comma-separated Android package names
+        required: true
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  vitals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: google-github-actions/auth@v2
+        id: gcp
+        with:
+          workload_identity_provider: projects/897971838089/locations/global/workloadIdentityPools/github/providers/freed
+          service_account: play-api@project-c649043d-4bc1-42f8-9b8.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/playdeveloperreporting
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Vitals
+        run: node tool/vitals.mjs
+        env:
+          PLAY_TOKEN: ${{ steps.gcp.outputs.access_token }}
+          PACKAGES: ${{ inputs.packages }}
+          OUT: ${{ runner.temp }}/out
+      - name: Seal
+        env:
+          KEY: ${{ secrets.ARTIFACT_KEY }}
+        run: |
+          cd "$RUNNER_TEMP"
+          tar czf out.tgz out
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:KEY -in out.tgz -out out.tgz.sealed
+          rm -rf out out.tgz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sealed
+          path: ${{ runner.temp }}/out.tgz.sealed
+          retention-days: 3
