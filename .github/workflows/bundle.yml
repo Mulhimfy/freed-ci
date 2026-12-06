@@ -33,7 +33,7 @@ on:
         description: The .aab file inside the artifact (for a sealed artifact, its path inside the sealed tarball, e.g. out/app.aab)
         default: ''
       key_secret:
-        description: Optional. Name of a secret of this repo holding the source runner's artifact key, for an artifact sealed with it (openssl aes-256-cbc pbkdf2 200000, a .tgz.sealed); decrypted here, never re-uploaded
+        description: Optional. Name of a secret of this repo holding the source runner's artifact key, for an artifact sealed with it (openssl aes-256-cbc pbkdf2 200000, a .tgz.sealed or sealed.bin); decrypted here, never re-uploaded
         default: ''
       notes:
         description: en-US release notes (at most 500 characters)
@@ -71,7 +71,9 @@ jobs:
             [ -n "$SEAL_KEY" ] || { echo "::error::secret $KEY_SECRET is empty or missing"; exit 1; }
             # The stored secret may or may not keep the key file's trailing newline: try both.
             export K1="$SEAL_KEY" K2="$SEAL_KEY"$'\n'
-            for f in "$RUNNER_TEMP"/bundle/*.sealed; do
+            # *.sealed, or sealed.bin (runners that seal every output as one sealed.bin)
+            for f in "$RUNNER_TEMP"/bundle/*.sealed "$RUNNER_TEMP"/bundle/sealed.bin; do
+              [ -e "$f" ] || continue
               ok=
               for k in K1 K2; do
                 if openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:$k -in "$f" -out "$f.tgz" 2>/dev/null \
