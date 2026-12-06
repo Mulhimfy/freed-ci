@@ -1,0 +1,51 @@
+Ai đó gửi cho bạn một tin nhắn rồi xóa đi trước khi bạn kịp đọc. Messages Recovery giữ lại nó, để bạn vẫn xem tin nhắn đã xóa, từng chữ một.
+
+Khôi phục tin nhắn đã xóa, nội dung bị thu hồi và ảnh, tệp bị gỡ khỏi các ứng dụng trò chuyện, gom về một nơi riêng tư trên điện thoại của bạn. Khi người gửi chọn "Xóa với mọi người" và bạn chỉ còn thấy "Tin nhắn này đã bị xóa", bản sao của bạn vẫn còn đó.
+
+Ứng dụng bằng tiếng Anh và rất đơn giản: một nút gạt là xong.
+
+CÁCH HOẠT ĐỘNG
+Điện thoại hiển thị mỗi tin mới dưới dạng thông báo. Ứng dụng giữ một bản sao riêng tư của các thông báo đó: một lịch sử thông báo dành riêng cho trò chuyện. Khi người gửi thu hồi, bản sao của bạn được đánh dấu, kèm giờ gửi và giờ gỡ. Không cần root, không cần tệp sao lưu, không dùng đám mây.
+
+BẠN NHẬN ĐƯỢC GÌ
+• Xem mọi thứ người gửi đã thu hồi, trong một danh sách
+• Cảnh báo ngay lúc đó, kèm tên người gửi
+• Xem lại tin nhắn đã xóa ngay trong cuộc trò chuyện đầy đủ, để đọc đúng ngữ cảnh
+• Lấy lại ảnh, video, ghi âm giọng nói và tài liệu đã về máy, xếp theo thư mục
+• Đọc cả cuộc trò chuyện mà không cần mở: không hiện đã xem, không gửi xác nhận đã đọc, giờ truy cập gần nhất không đổi
+• Cả nội dung đã chỉnh sửa: chữ ban đầu và chữ sau khi sửa
+• Cho trò chuyện riêng và nhóm, biết ai đã gỡ gì
+• Tìm kiếm mọi thứ, xuất cuộc trò chuyện ra văn bản, khóa tất cả bằng mật mã
+• Giao diện tối và sáng, cỡ chữ điều chỉnh được
+
+DÙNG VỚI MỌI ỨNG DỤNG TRÒ CHUYỆN
+Một ứng dụng khôi phục tin nhắn cho các ứng dụng nhắn tin, mạng xã hội và SMS trên điện thoại. Các ứng dụng trò chuyện được chọn sẵn ở lần mở đầu tiên, ứng dụng khác chỉ cần một chạm. Phục hồi tin nhắn đã xóa, xem tin nhắn đã thu hồi và lịch sử thông báo, tất cả ở một nơi.
+
+TRUNG THỰC NGAY TỪ ĐẦU
+Nhiều ứng dụng hứa lấy lại những gì bị xóa từ nhiều năm trước. Không ứng dụng nào làm được điều đó. Đây là công cụ chống xóa, bắt đầu hoạt động ngay khi bạn bật nó:
+• Những gì bị gỡ trước khi cài đặt thì không thể lấy lại, bằng ứng dụng này hay bất kỳ ứng dụng nào khác
+• Chữ được giữ khi đến dưới dạng thông báo. Cuộc trò chuyện đã tắt tiếng, hoặc đang mở trên màn hình, sẽ không có thông báo
+• Ảnh và video được giữ sau khi tải xong. Ảnh gửi dạng xem một lần không bao giờ được lưu
+
+Thử trong năm giây: bài kiểm tra có sẵn gửi một tin mẫu, thu hồi nó và cho bạn thấy nó đã được khôi phục.
+
+LUÔN HOẠT ĐỘNG
+Một số điện thoại dừng ứng dụng chạy nền để tiết kiệm pin. Ứng dụng tự kiểm tra mỗi nửa giờ và sau khi khởi động lại. Nếu điện thoại tạm dừng nó, bạn nhận một cảnh báo rõ ràng và cách sửa chỉ với một chạm, trước khi mất bất cứ thứ gì.
+
+RIÊNG TƯ TỪ THIẾT KẾ
+• Không có quyền truy cập internet: những gì bạn khôi phục không thể rời khỏi điện thoại
+• Không quảng cáo, không tài khoản, không thuê bao
+• Bạn chọn ứng dụng và cuộc trò chuyện nào được giữ, và có thể xóa mọi thứ bất cứ lúc nào
+
+MẸO
+• Bật thông báo cho các ứng dụng trò chuyện
+• Để chế độ tự động tải xuống, để ảnh và ghi âm được giữ lại
+• Dùng thẻ Deleted để xem nhanh, và nút All / Deleted trong một cuộc trò chuyện
+
+DÀNH CHO AI
+Cho bất kỳ ai từng nhìn dòng "Tin nhắn này đã bị xóa" và tự hỏi nó viết gì. Cho những nhóm chat trôi quá nhanh. Để giữ lại giá tiền, địa chỉ hay lời hứa mà ai đó sau này sửa hoặc thu hồi. Nếu bạn đang tìm cách khôi phục tin nhắn đã xóa, xem lại tin nhắn đã xóa hay lấy lại cuộc trò chuyện bị mất, đây là cách đơn giản và riêng tư để làm điều đó từ hôm nay.
+
+QUYỀN TRUY CẬP
+Messages Recovery cần quyền truy cập thông báo để đọc các thông báo trò chuyện gửi đến. Quyền này chỉ dùng để giữ cuộc trò chuyện của chính bạn trên chính điện thoại của bạn.
+
+Đây là ứng dụng độc lập, không liên kết với bất kỳ dịch vụ nhắn tin nào.

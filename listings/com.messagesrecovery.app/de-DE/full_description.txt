@@ -1,0 +1,51 @@
+Jemand hat dir eine Nachricht geschickt und sie gelöscht, bevor du sie lesen konntest. Messages Recovery hebt sie auf, damit du gelöschte Nachrichten lesen kannst, Wort für Wort.
+
+Gelöschte Nachrichten wiederherstellen, zurückgezogene Texte und entfernte Medien aus deinen Chat-Apps: alles an einem privaten Ort auf deinem Handy. Tippt jemand auf „Für alle löschen“ und du siehst nur noch „Diese Nachricht wurde gelöscht“, bleibt deine Kopie erhalten.
+
+Die App ist auf Englisch und ganz einfach: ein Schalter, fertig.
+
+SO FUNKTIONIERT ES
+Dein Handy zeigt jede neue Nachricht als Benachrichtigung an. Die App behält davon eine private Kopie: einen Benachrichtigungsverlauf für Chats. Nimmt der Absender etwas zurück, wird deine Kopie markiert, mit Sende- und Löschzeit. Kein Root, keine Backup-Dateien, keine Cloud.
+
+DAS BEKOMMST DU
+• Gelöschte Nachrichten sehen: alles, was Absender zurückgenommen haben, in einer Liste
+• Sofort eine Meldung, mit dem Namen des Absenders
+• Zurückgezogene Texte im ganzen Chat, damit du sie im Zusammenhang liest
+• Fotos, Videos, Sprachnachrichten oder Dokumente retten, die angekommen sind, sortiert in Medienordnern
+• Chats lesen, ohne sie zu öffnen: keine Lesebestätigung, dein „Zuletzt online“ bleibt gleich
+• Auch bearbeitete Texte: was zuerst dastand und was daraus wurde
+• In Einzel- wie Gruppenchats siehst du, wer was gelöscht hat
+• Alles durchsuchen, einen Chat als Text exportieren, alles mit einem Code sperren
+• Dunkles oder helles Design, einstellbare Schriftgröße
+
+FÜR ALLE DEINE CHAT-APPS
+Eine App für Chat-, Social-Media- und SMS-Apps auf deinem Handy. Chat-Apps sind beim ersten Start schon gewählt, jede andere App ist einen Fingertipp entfernt. Verlorene Chats zurückholen, gelöschte Nachrichten sichtbar machen, dazu ein Benachrichtigungsverlauf, alles an einem Ort.
+
+EHRLICH VON ANFANG AN
+Viele Apps versprechen, Nachrichten von vor Jahren zurückzuholen. Das kann keine App. Dies ist ein Schutz vor dem Löschen, der ab dem Moment arbeitet, in dem du ihn einschaltest:
+• Was vor der Installation entfernt wurde, kommt nicht zurück, weder mit dieser noch mit einer anderen App
+• Ein Text wird gespeichert, wenn er als Benachrichtigung ankommt. Stummgeschaltete oder gerade geöffnete Chats zeigen keine Benachrichtigung
+• Medien werden gespeichert, sobald sie fertig geladen sind. Fotos zur einmaligen Ansicht werden nie gespeichert
+
+In fünf Sekunden ausprobieren: Der eingebaute Test schickt einen Beispieltext, nimmt ihn zurück und zeigt ihn dir wiederhergestellt.
+
+LÄUFT WEITER
+Manche Handys stoppen Apps im Hintergrund, um Akku zu sparen. Die App prüft sich jede halbe Stunde und nach jedem Neustart selbst. Hat dein Handy sie pausiert, bekommst du eine klare Meldung samt Lösung per Fingertipp, bevor etwas verloren geht.
+
+PRIVAT VON GRUND AUF
+• Keine Internet-Berechtigung: Was du wiederherstellst, kann dein Handy nicht verlassen
+• Keine Werbung, kein Konto, kein Abo
+• Du wählst, welche Apps und Chats gespeichert werden, und kannst alles jederzeit entfernen
+
+TIPPS
+• Lass die Benachrichtigungen deiner Chat-Apps eingeschaltet
+• Lass den Auto-Download an, damit Fotos und Sprachnachrichten bleiben
+• Tab Deleted für den schnellen Blick, Schalter All / Deleted im Chat
+
+FÜR WEN
+Für alle, die auf „Diese Nachricht wurde gelöscht“ gestarrt und sich gefragt haben, was dort stand. Für Gruppenchats, die zu schnell laufen. Um den Preis, die Adresse oder das Versprechen festzuhalten, das jemand später geändert oder zurückgenommen hat. Wenn du gelöschte Nachrichten wiederherstellen, gelöschte Nachrichten lesen oder einen verlorenen Chat zurückholen willst, ist das der einfache, private Weg, ab heute.
+
+BERECHTIGUNG
+Messages Recovery braucht Zugriff auf Benachrichtigungen, um eingehende Chat-Benachrichtigungen zu lesen. Er dient nur dazu, deine eigenen Unterhaltungen auf deinem Handy aufzubewahren.
+
+Dies ist eine unabhängige App. Sie ist mit keinem Messaging-Dienst verbunden.

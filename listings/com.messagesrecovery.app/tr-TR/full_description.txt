@@ -1,0 +1,51 @@
+Biri size mesaj gönderdi, sonra siz okuyamadan sildi. Messages Recovery o mesajı saklar; böylece silinen mesajları görme şansınız olur, kelimesi kelimesine.
+
+Sohbet uygulamalarınız için silinen mesajları kurtarma aracı: geri alınan yazılar ve kaldırılan medya, telefonunuzda size özel bir yerde durur. Gönderen "Herkesten sil"e dokunduğunda ve siz yalnızca "Bu mesaj silindi" yazısını gördüğünüzde, sizin kopyanız yerinde kalır.
+
+Uygulama İngilizcedir ve çok basittir: tek anahtar, o kadar.
+
+NASIL ÇALIŞIR
+Telefonunuz her yeni mesajı bildirim olarak gösterir. Uygulama bu bildirimlerin özel kopyasını tutar: sohbetler için yapılmış bildirim geçmişi. Gönderen mesajı geri aldığında kopyanız, gönderildiği ve kaldırıldığı saatle birlikte işaretlenir. Root yok, yedek dosyası yok, bulut yok.
+
+NELER SUNAR
+• Silinen mesajları görme: gönderenlerin geri aldığı her şey tek listede
+• Mesaj kaldırıldığı anda, gönderenin adıyla uyarı
+• Geri alınan yazıları sohbetin tamamı içinde görün, bağlamıyla okuyun
+• Telefonunuza ulaşan fotoğrafları, videoları, sesli mesajları ve belgeleri kurtarın, medya klasörleriyle
+• Mesajları ve sohbetlerin tamamını açmadan okuyun: hiçbir şey görüldü olarak işaretlenmez, okundu bilgisi gitmez, son görülmeniz değişmez
+• Düzenlenen yazılar da: önce ne yazıyordu, sonra neye çevrildi
+• Birebir ve grup sohbetlerinde, kimin neyi sildiğiyle birlikte
+• Her şeyde arama, sohbeti metin olarak dışa aktarma, hepsini şifreyle kilitleme
+• Koyu ve açık görünüm, ayarlanabilir yazı boyutu
+
+TÜM SOHBET UYGULAMALARINIZDA
+Telefonunuzdaki mesajlaşma, sosyal medya ve SMS uygulamaları için tek mesaj kurtarma uygulaması. Sohbet uygulamaları ilk açılışta sizin için seçilir, diğer her uygulama bir dokunuş uzağınızda. Kaybolan sohbetleri geri getirme, herkesten silinen mesajları görme ve bildirim geçmişi, hepsi tek yerde.
+
+DÜRÜST BİR KURTARMA
+Pek çok mesaj kurtarma uygulaması, yıllar önce silinen mesajları geri getirme sözü verir. Hiçbir uygulama bunu yapamaz. Bu, siz açtığınız andan itibaren çalışmaya başlayan silme önleme aracıdır:
+• Uygulamayı kurmadan önce kaldırılan hiçbir şey geri gelmez; ne bununla ne de başka uygulamayla
+• Yazı, bildirim olarak geldiğinde saklanır. Sessize alınmış ya da ekranınızda açık duran sohbet bildirim göstermez
+• Medya, indirilmesi bittikten sonra saklanır. Tek seferlik görüntülenmek üzere gönderilen fotoğraflar asla kaydedilmez
+
+Beş saniyede deneyin: yerleşik test örnek mesaj gönderir, geri alır ve kurtarılmış hâlini gösterir.
+
+ÇALIŞMAYA DEVAM EDER
+Bazı telefonlar pil tasarrufu için arka plandaki uygulamaları durdurur. Uygulama her yarım saatte bir ve yeniden başlatmadan sonra kendini kontrol eder. Telefonunuz onu duraklattıysa, hiçbir şey kaybolmadan önce net bir uyarı ve tek dokunuşla çözüm alırsınız.
+
+BAŞTAN GİZLİ
+• İnternet izni yok: kurtardığınız şey telefonunuzdan çıkamaz
+• Reklam yok, hesap yok, abonelik yok
+• Hangi uygulamaların ve sohbetlerin saklanacağını siz seçersiniz, istediğiniz zaman her şeyi silebilirsiniz
+
+İPUÇLARI
+• Sohbet uygulamalarınızın bildirimlerini açık tutun
+• Fotoğraf ve sesli mesajlar saklanabilsin diye otomatik indirmeyi açık bırakın
+• Hızlı bakış için Deleted sekmesini, sohbet içinde All / Deleted anahtarını kullanın
+
+KİMLER İÇİN
+"Bu mesaj silindi" yazısına bakıp ne yazdığını merak eden herkes için. Çok hızlı akan grup sohbetleri için. Birinin sonradan düzenlediği ya da geri aldığı fiyatı, adresi veya sözü saklamak için. Silinen mesajları kurtarma, silinen mesajları görme ya da kaybolan sohbeti geri getirme yolu arıyorsanız, bugünden itibaren bunu yapmanın basit ve özel yolu bu.
+
+İZİN
+Messages Recovery, gelen sohbet bildirimlerini okumak için bildirim erişimine ihtiyaç duyar. Bu erişim yalnızca kendi konuşmalarınızı kendi telefonunuzda saklamak için kullanılır.
+
+Bu bağımsız bir uygulamadır. Hiçbir mesajlaşma hizmetiyle bağlantılı değildir.

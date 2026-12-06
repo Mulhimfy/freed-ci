@@ -1,0 +1,51 @@
+Quelqu'un vous a envoyé un message, puis l'a supprimé avant que vous puissiez le lire. Messages Recovery le garde : vous pouvez voir les messages supprimés, mot pour mot.
+
+Récupérez les messages supprimés, textes retirés et médias effacés de vos applis de discussion, dans un coin privé de votre téléphone. Quand l'expéditeur touche « Supprimer pour tout le monde » et qu'il ne vous reste que « Ce message a été supprimé », votre copie, elle, reste.
+
+L'appli est en anglais et très simple : un interrupteur, c'est tout.
+
+COMMENT ÇA MARCHE
+Votre téléphone affiche chaque nouveau message en notification. L'appli en garde une copie privée : un historique des notifications pensé pour vos discussions. Quand l'expéditeur retire un message, votre copie est marquée avec l'heure d'envoi et de suppression. Sans root, sans fichier de sauvegarde, sans cloud.
+
+CE QUE VOUS OBTENEZ
+• Voir les messages supprimés : tout ce qu'un expéditeur a retiré, dans une seule liste
+• Une alerte dès que ça arrive, avec le nom de l'expéditeur
+• Chaque texte effacé à sa place dans la conversation, pour le lire en contexte
+• Récupérez photos, vidéos, vocaux et documents reçus, rangés en dossiers
+• Lisez sans ouvrir la conversation : pas d'accusé de lecture, votre dernière connexion ne bouge pas
+• Les textes modifiés aussi : la version d'origine et la nouvelle
+• Discussions à deux et en groupe, avec qui a supprimé quoi
+• Recherche dans tout, export d'une conversation en texte, verrouillage par code
+• Thème sombre ou clair, taille du texte réglable
+
+TOUTES VOS DISCUSSIONS
+Une seule appli de récupération des messages pour vos messageries, réseaux sociaux et SMS. Vos applis de discussion sont choisies au premier lancement, toute autre s'ajoute d'un geste. Récupération des messages supprimés, des conversations effacées et historique des notifications, au même endroit.
+
+UNE RÉCUPÉRATION HONNÊTE
+Beaucoup d'applis promettent de restaurer les messages supprimés il y a des années. Aucune appli ne le peut. Celle-ci est un outil anti-suppression qui travaille dès que vous l'activez :
+• Ce qui a été effacé avant l'installation ne peut pas revenir, ni avec cette appli ni avec une autre
+• Un texte est gardé quand il arrive en notification. Une discussion en sourdine ou ouverte à l'écran n'en affiche pas
+• Un média est gardé une fois téléchargé. Une photo à vue unique n'est jamais enregistrée
+
+Essayez en cinq secondes : le test intégré envoie un texte d'exemple, le retire et vous le montre récupéré.
+
+TOUJOURS EN MARCHE
+Certains téléphones arrêtent les applis en arrière-plan pour économiser la batterie. L'appli se vérifie toutes les demi-heures et après un redémarrage. Si votre téléphone l'a mise en pause, vous recevez une alerte claire et une solution en un geste, avant toute perte.
+
+PRIVÉE PAR CONCEPTION
+• Aucune permission internet : ce que vous récupérez ne peut pas quitter votre téléphone
+• Pas de pub, pas de compte, pas d'abonnement
+• Vous choisissez les applis et discussions gardées, et pouvez tout effacer à tout moment
+
+ASTUCES
+• Laissez activées les notifications de vos applis de discussion
+• Gardez le téléchargement automatique pour conserver photos et vocaux
+• L'onglet Deleted pour un coup d'œil, le bouton All / Deleted dans une conversation
+
+POUR QUI
+Pour tous ceux qui ont fixé « Ce message a été supprimé » en se demandant ce qu'il disait. Pour les groupes qui défilent trop vite. Pour garder le prix, l'adresse ou la promesse que quelqu'un a modifiée ou retirée ensuite. Si vous cherchiez comment récupérer les messages supprimés, lire les messages supprimés ou retrouver une conversation perdue, voici la façon simple et privée, dès aujourd'hui.
+
+AUTORISATION
+Messages Recovery a besoin de l'accès aux notifications pour lire les notifications de discussion entrantes. Il sert uniquement à garder vos conversations sur votre propre téléphone.
+
+Cette appli est indépendante. Elle n'est affiliée à aucun service de messagerie.
