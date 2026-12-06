@@ -42,7 +42,10 @@ for (const pkg of PACKAGES.split(',').map((p) => p.trim()).filter(Boolean)) {
   } catch (e) { lines.push('rates: ' + e.message); }
   let issues = [];
   try {
-    const r = await call('GET', `${R}/apps/${pkg}/errorIssues:search?pageSize=50`);
+    const end = new Date(); end.setUTCHours(0, 0, 0, 0);
+    const start = new Date(end.getTime() - 28 * 86400000);
+    const iv = (k, d) => `interval.${k}.year=${d.getUTCFullYear()}&interval.${k}.month=${d.getUTCMonth() + 1}&interval.${k}.day=${d.getUTCDate()}&interval.${k}.timeZone.id=UTC`;
+    const r = await call('GET', `${R}/apps/${pkg}/errorIssues:search?pageSize=50&${iv('startTime', start)}&${iv('endTime', end)}`);
     issues = (r.errorIssues ?? []).sort((a, b) => Number(b.distinctUsers ?? 0) - Number(a.distinctUsers ?? 0));
   } catch (e) { lines.push('issues: ' + e.message); }
   const crashes = issues.filter((i) => i.type === 'CRASH'), anrs = issues.filter((i) => i.type === 'APPLICATION_NOT_RESPONDING');
