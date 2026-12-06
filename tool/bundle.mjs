@@ -48,6 +48,12 @@ console.log('validated');
 await api('POST', `/edits/${edit}:commit`);
 console.log('committed');
 
-const after = await api('POST', '/edits', {});
-console.log(`${PACKAGE} ${TRACK} after:\n${show(await api('GET', `/edits/${after.id}/tracks/${TRACK}`))}`);
-await api('DELETE', `/edits/${after.id}`);
+// The release is committed above; the read-back below only reports it. A Google hiccup here (e.g. a 503
+// on the read-only edit) must not turn a good upload red, so it is a warning, not a failure.
+try {
+  const after = await api('POST', '/edits', {});
+  console.log(`${PACKAGE} ${TRACK} after:\n${show(await api('GET', `/edits/${after.id}/tracks/${TRACK}`))}`);
+  await api('DELETE', `/edits/${after.id}`).catch((e) => console.log(`warning: read-only edit not deleted (${e.message.slice(0, 120)}); it expires by itself`));
+} catch (e) {
+  console.log(`warning: committed, but the read-back failed (${e.message.slice(0, 120)}); check the track with action=check`);
+}
