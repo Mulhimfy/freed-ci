@@ -1,10 +1,13 @@
 // Play vitals for any app of the account (Play Developer Reporting API): 28-day crash and ANR rates,
 // the open error issues (crashes, ANRs) and one sample report (stack trace) for each of the top issues.
 // Stdout (public log) gets counts only; the full text goes to $OUT/<package>.txt, sealed by the workflow.
-// Env: PLAY_TOKEN, PACKAGES (comma-separated), OUT.
+// Env: PLAY_TOKEN, PACKAGES (comma-separated), OUT. Optional, for a deeper look: SAMPLES (reports per issue,
+// default 1), LINES (lines per report, default 45, 0 = all), TOP (issues with samples, default 15),
+// ONLY (CRASH or APPLICATION_NOT_RESPONDING: samples for that type only).
 import { mkdirSync, writeFileSync } from 'node:fs';
 
-const { PLAY_TOKEN, PACKAGES, OUT = 'out' } = process.env;
+const { PLAY_TOKEN, PACKAGES, OUT = 'out', ONLY = '' } = process.env;
+const SAMPLES = Number(process.env.SAMPLES || 1), LINES = Number(process.env.LINES || 45), TOP = Number(process.env.TOP || 15);
 const R = 'https://playdeveloperreporting.googleapis.com/v1beta1';
 mkdirSync(OUT, { recursive: true });
 async function call(method, url, body) {
@@ -55,12 +58,14 @@ for (const pkg of PACKAGES.split(',').map((p) => p.trim()).filter(Boolean)) {
   for (const [n, i] of issues.entries()) {
     lines.push(`## ${n + 1}. ${i.type} users=${i.distinctUsers} reports=${i.errorReportCount} versions ${i.firstAppVersion?.versionCode}..${i.lastAppVersion?.versionCode} last=${i.lastErrorReportTime}`);
     lines.push(`cause: ${i.cause}`, `location: ${i.location}`);
-    if (n < 15) {
+    if (n < TOP && (!ONLY || i.type === ONLY)) {
       try {
         const id = i.name.split('/').pop();
-        const rep = await call('GET', `${R}/apps/${pkg}/errorReports:search?pageSize=1&${window28}&filter=${encodeURIComponent(`errorIssueId = ${id}`)}`);
-        const e = rep.errorReports?.[0];
-        if (e) lines.push(`sample: versionCode ${e.appVersion?.versionCode} ${e.deviceModel?.marketingName ?? ''} Android ${e.osVersion?.apiLevel ?? ''}`, '```', (e.reportText ?? '').split('\n').slice(0, 45).join('\n'), '```');
+        const rep = await call('GET', `${R}/apps/${pkg}/errorReports:search?pageSize=${SAMPLES}&${window28}&filter=${encodeURIComponent(`errorIssueId = ${id}`)}`);
+        for (const e of rep.errorReports ?? []) {
+          const text = (e.reportText ?? '').split('\n');
+          lines.push(`sample: versionCode ${e.appVersion?.versionCode} ${e.deviceModel?.marketingName ?? ''} Android ${e.osVersion?.apiLevel ?? ''} ${e.eventTime ?? ''}`, '```', (LINES ? text.slice(0, LINES) : text).join('\n'), '```');
+        }
       } catch (e) { lines.push('sample: ' + e.message); }
     }
     lines.push('');

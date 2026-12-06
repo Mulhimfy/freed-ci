@@ -9,6 +9,18 @@ on:
       packages:
         description: Comma-separated Android package names
         required: true
+      samples:
+        description: Sample reports per issue
+        default: '1'
+      lines:
+        description: Lines per sample report (0 = all)
+        default: '45'
+      top:
+        description: Issues that get samples (top N by users)
+        default: '15'
+      only:
+        description: Samples for one type only (CRASH or APPLICATION_NOT_RESPONDING), empty = both
+        default: ''
 
 permissions:
   contents: read
@@ -37,6 +49,10 @@ jobs:
         env:
           PLAY_TOKEN: ${{ steps.gcp.outputs.access_token }}
           PACKAGES: ${{ inputs.packages }}
+          SAMPLES: ${{ inputs.samples }}
+          LINES: ${{ inputs.lines }}
+          TOP: ${{ inputs.top }}
+          ONLY: ${{ inputs.only }}
           OUT: ${{ runner.temp }}/out
       - name: Seal
         env:
