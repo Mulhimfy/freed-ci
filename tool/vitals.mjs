@@ -41,11 +41,12 @@ for (const pkg of PACKAGES.split(',').map((p) => p.trim()).filter(Boolean)) {
     lines.push('anr 28d:   ' + await rate(pkg, 'anrRateMetricSet', ['anrRate28dUserWeighted', 'userPerceivedAnrRate28dUserWeighted', 'distinctUsers']));
   } catch (e) { lines.push('rates: ' + e.message); }
   let issues = [];
+  const end = new Date(); end.setUTCHours(0, 0, 0, 0);
+  const start = new Date(end.getTime() - 28 * 86400000);
+  const iv = (k, d) => `interval.${k}.year=${d.getUTCFullYear()}&interval.${k}.month=${d.getUTCMonth() + 1}&interval.${k}.day=${d.getUTCDate()}&interval.${k}.timeZone.id=UTC`;
+  const window28 = `${iv('startTime', start)}&${iv('endTime', end)}`;
   try {
-    const end = new Date(); end.setUTCHours(0, 0, 0, 0);
-    const start = new Date(end.getTime() - 28 * 86400000);
-    const iv = (k, d) => `interval.${k}.year=${d.getUTCFullYear()}&interval.${k}.month=${d.getUTCMonth() + 1}&interval.${k}.day=${d.getUTCDate()}&interval.${k}.timeZone.id=UTC`;
-    const r = await call('GET', `${R}/apps/${pkg}/errorIssues:search?pageSize=50&${iv('startTime', start)}&${iv('endTime', end)}`);
+    const r = await call('GET', `${R}/apps/${pkg}/errorIssues:search?pageSize=50&${window28}`);
     issues = (r.errorIssues ?? []).sort((a, b) => Number(b.distinctUsers ?? 0) - Number(a.distinctUsers ?? 0));
   } catch (e) { lines.push('issues: ' + e.message); }
   const crashes = issues.filter((i) => i.type === 'CRASH'), anrs = issues.filter((i) => i.type === 'APPLICATION_NOT_RESPONDING');
@@ -54,12 +55,12 @@ for (const pkg of PACKAGES.split(',').map((p) => p.trim()).filter(Boolean)) {
   for (const [n, i] of issues.entries()) {
     lines.push(`## ${n + 1}. ${i.type} users=${i.distinctUsers} reports=${i.errorReportCount} versions ${i.firstAppVersion?.versionCode}..${i.lastAppVersion?.versionCode} last=${i.lastErrorReportTime}`);
     lines.push(`cause: ${i.cause}`, `location: ${i.location}`);
-    if (n < 10) {
+    if (n < 15) {
       try {
         const id = i.name.split('/').pop();
-        const rep = await call('GET', `${R}/apps/${pkg}/errorReports:search?pageSize=1&filter=${encodeURIComponent(`errorIssueId = ${id}`)}`);
+        const rep = await call('GET', `${R}/apps/${pkg}/errorReports:search?pageSize=1&${window28}&filter=${encodeURIComponent(`errorIssueId = ${id}`)}`);
         const e = rep.errorReports?.[0];
-        if (e) lines.push(`sample: versionCode ${e.appVersion?.versionCode} ${e.deviceModel?.marketingName ?? ''} Android ${e.osVersion?.apiLevel ?? ''}`, '```', (e.reportText ?? '').split('\n').slice(0, 60).join('\n'), '```');
+        if (e) lines.push(`sample: versionCode ${e.appVersion?.versionCode} ${e.deviceModel?.marketingName ?? ''} Android ${e.osVersion?.apiLevel ?? ''}`, '```', (e.reportText ?? '').split('\n').slice(0, 45).join('\n'), '```');
       } catch (e) { lines.push('sample: ' + e.message); }
     }
     lines.push('');
