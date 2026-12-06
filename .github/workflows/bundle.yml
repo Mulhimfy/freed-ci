@@ -2,7 +2,8 @@ name: Play bundle release
 
 # Releases an .aab that another public workflow-only repo already built and signed (its artifact) to a
 # track of any app of the developer account (tool/bundle.mjs). Nothing is built or signed here and no
-# key is involved: the bundle only passes through. Keyless sign-in like play.yml.
+# key is involved: the bundle only passes through. Keyless sign-in like play.yml. A sealed artifact
+# (key_secret) is decrypted inside the job only; nothing decrypted is uploaded or printed.
 on:
   workflow_dispatch:
     inputs:
@@ -29,7 +30,10 @@ on:
         description: Artifact name in that run
         default: ''
       file:
-        description: The .aab file inside the artifact
+        description: The .aab file inside the artifact (for a sealed artifact, its path inside the sealed tarball, e.g. out/app.aab)
+        default: ''
+      key_secret:
+        description: Optional. Name of a secret of this repo holding the source runner's artifact key, for an artifact sealed with it (openssl aes-256-cbc pbkdf2 200000, a .tgz.sealed); decrypted here, never re-uploaded
         default: ''
       notes:
         description: en-US release notes (at most 500 characters)
@@ -58,8 +62,25 @@ jobs:
           RUN_ID: ${{ inputs.run_id }}
           ARTIFACT: ${{ inputs.artifact }}
           FILE: ${{ inputs.file }}
+          KEY_SECRET: ${{ inputs.key_secret }}
+          SEAL_KEY: ${{ inputs.key_secret != '' && secrets[inputs.key_secret] || '' }}
         run: |
           gh run download "$RUN_ID" -R "$SRC_REPO" -n "$ARTIFACT" -D "$RUNNER_TEMP/bundle"
+          if [ -n "$KEY_SECRET" ]; then
+            case "$KEY_SECRET" in *_ARTIFACT_KEY) ;; *) echo "::error::key_secret must name an *_ARTIFACT_KEY secret"; exit 1 ;; esac
+            [ -n "$SEAL_KEY" ] || { echo "::error::secret $KEY_SECRET is empty or missing"; exit 1; }
+            # The stored secret may or may not keep the key file's trailing newline: try both.
+            export K1="$SEAL_KEY" K2="$SEAL_KEY"$'\n'
+            for f in "$RUNNER_TEMP"/bundle/*.sealed; do
+              ok=
+              for k in K1 K2; do
+                if openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:$k -in "$f" -out "$f.tgz" 2>/dev/null \
+                  && tar xzf "$f.tgz" -C "$RUNNER_TEMP/bundle" 2>/dev/null; then ok=1; break; fi
+              done
+              rm -f "$f" "$f.tgz"
+              [ -n "$ok" ] || { echo "::error::could not decrypt $(basename "$f")"; exit 1; }
+            done
+          fi
           aab="$RUNNER_TEMP/bundle/$FILE"
           case "$aab" in *.aab) ;; *) echo "::error::not an .aab"; exit 1 ;; esac
           test -f "$aab"
