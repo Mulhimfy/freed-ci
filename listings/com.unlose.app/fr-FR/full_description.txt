@@ -1,0 +1,47 @@
+Une photo supprimée que vous vouliez garder ? Photos Recovery montre ce qui reste sur votre téléphone et le ramène : récupérer photos supprimées, restaurer photos et vidéos effacées, retrouver des images crues perdues. Gratuit, sans pub, sans compte.
+
+Cette appli de récupération photo cherche là où attendent les fichiers supprimés : corbeille du téléphone, de la galerie ou du gestionnaire de fichiers, miniatures en cache, copies cachées d'autres applis et cartes mémoire. Elle marche hors ligne et range vos choix dans la galerie ou un coffre privé.
+
+OÙ ELLE CHERCHE
+• Corbeilles : celle d'Android, de la galerie ou du gestionnaire de fichiers, avec les jours restants pour chaque élément.
+• Miniatures : petites copies de vos images, qui survivent souvent à l'original ; on peut encore en tirer des images.
+• Copies cachées : photos et vidéos que chats et réseaux sociaux gardent dans des dossiers absents de la galerie.
+• Dans les applis : avec Shizuku (gratuit, sans root), elle lit aussi le cache des messageries, galeries et navigateurs (Android/data).
+• Images reconstruites : l'analyse approfondie reconstruit des images entières logées dans le cache.
+• Cartes mémoire : récupération de carte SD via un lecteur USB. Photos et vidéos supprimées d'appareils photo, drones et téléphones reviennent avec leur nom, même après un formatage rapide.
+
+RÉCUPÉRER DES PHOTOS SUPPRIMÉES EN TROIS ÉTAPES
+1. Touchez Start recovery puis Photos, Videos, Audio ou Files. L'analyse rapide prend une minute ; l'approfondie va plus loin.
+2. Prévisualisez chaque trouvaille : zoom, date, taille, lieu.
+3. Sélectionnez et touchez Recover. Les copies vont dans un nouvel album.
+
+RÉCUPÉRATION PHOTO ET PLUS
+• Récupérer une vidéo supprimée : lisez-la avant de l'enregistrer.
+• Audio : notes vocales et enregistrements.
+• Récupération de fichiers : PDF, documents, tableurs et archives encore dans une corbeille ou un dossier caché.
+• Remettre en place : renvoyez un élément de la corbeille Android à sa place.
+• Corbeilles cloud : ouvrez au même endroit celles de vos services photo et de stockage.
+• Restaurez en lot, filtrez par date, taille ou source. Thèmes sombre et clair.
+
+COFFRE PHOTO
+Gardez privé ce que vous récupérez : coffre à code, empreinte digitale et code en plus pour tout album. Masquez photos et vidéos de la galerie, remettez-les à volonté ou verrouillez l'appli entière.
+
+FORMATS
+Photos : JPG, PNG, HEIC, WebP, GIF, DNG. Vidéos : MP4, MOV, 3GP, MKV, WebM. Audio : MP3, M4A, AMR, OGG, WAV. Fichiers : PDF, DOC, XLS, PPT, ZIP.
+
+CE QUI PEUT REVENIR, OU PAS
+Dans la mémoire interne, quand un fichier a quitté toutes les corbeilles et caches, Android efface son espace et aucune appli ne peut le ramener. Sur une carte mémoire, un fichier supprimé reste jusqu'à ce qu'un nouveau prenne sa place. L'appli montre ce qui existe encore : vous récupérez les anciennes photos encore présentes et cessez de chercher les autres. Ici, récupération d'images signifie de vrais fichiers à ouvrir.
+
+PRIVÉE ET GRATUITE
+• Sans pub, sans achat intégré, sans compte, sans pistage.
+• Aucune permission internet : rien ne quitte votre téléphone par cette appli.
+• Elle ne modifie ni ne supprime jamais ses trouvailles ; elle en enregistre des copies, à votre choix.
+• L'accès à tous les fichiers sert seulement à lire corbeilles, caches et dossiers cachés.
+• L'appli elle-même est en anglais.
+
+CONSEILS
+• Analysez vite : la plupart des téléphones vident leur corbeille après environ 30 jours.
+• Retirez la carte de l'appareil photo et analysez-la avant de reprendre des photos.
+• Rien avec l'analyse rapide ? Essayez l'approfondie, la carte mémoire et vos corbeilles cloud.
+
+Pour qui a supprimé la mauvaise photo, vidé sa galerie ou formaté une carte par erreur : un outil privé pour photos, vidéos, audio et documents. Vous cherchez à récupérer photos et vidéos supprimées, une corbeille pour images effacées ou une récupération photo sans pub ? Ouvrez Photos Recovery et touchez Start recovery.

@@ -1,0 +1,47 @@
+Lỡ tay xóa một tấm hình muốn giữ? Photos Recovery cho bạn thấy những gì thật sự còn trong điện thoại và lấy lại chúng: khôi phục ảnh đã xóa, lấy lại hình và video bị xóa, tìm lại tập tin hình bạn tưởng đã mất. Miễn phí, không quảng cáo, không cần tài khoản.
+
+Ứng dụng khôi phục ảnh này tìm đúng nơi tập tin bị xóa đang nằm chờ: thùng rác của điện thoại, thùng rác của thư viện hoặc trình quản lý tệp, bộ nhớ đệm hình thu nhỏ, bản sao ẩn do ứng dụng khác giữ lại và thẻ nhớ. Ứng dụng chạy không cần mạng, lưu thứ bạn chọn vào thư viện hoặc vào két riêng tư.
+
+NƠI ỨNG DỤNG TÌM
+• Thùng rác: của Android và của thư viện hoặc trình quản lý tệp, kèm số ngày còn lại trước khi từng mục bị dọn sạch.
+• Hình thu nhỏ: bản sao nhỏ điện thoại tạo ra từ hình của bạn. Chúng thường còn lại sau khi bản gốc bị xóa, nên vẫn lấy lại hình được từ đó.
+• Bản sao ẩn: hình và video mà ứng dụng chat, mạng xã hội cất trong thư mục thư viện không hiển thị.
+• Bên trong ứng dụng: với Shizuku (miễn phí, không cần root), nó còn đọc bộ nhớ đệm của ứng dụng nhắn tin, thư viện và trình duyệt trong Android/data.
+• Dựng lại hình: quét sâu dựng lại trọn vẹn những tấm hình nằm trong tập tin bộ nhớ đệm.
+• Thẻ nhớ: khôi phục thẻ SD qua đầu đọc thẻ USB. Hình và video bị xóa từ máy ảnh, flycam, điện thoại trở lại với đúng tên, kể cả sau khi định dạng nhanh.
+
+KHÔI PHỤC ẢNH ĐÃ XÓA TRONG BA BƯỚC
+1. Chạm Start recovery rồi chọn Photos, Videos, Audio hoặc Files. Quét nhanh mất khoảng một phút; quét sâu tìm xa hơn.
+2. Xem trước từng kết quả: phóng to, kiểm tra ngày, dung lượng và nơi tìm thấy.
+3. Chọn rồi chạm Recover. Bản sao được lưu vào một album mới trong thư viện.
+
+LẤY LẠI ẢNH VÀ HƠN THẾ
+• Khôi phục video đã xóa: phát thử trước khi lưu.
+• Âm thanh: tin nhắn thoại và bản ghi âm.
+• Khôi phục tập tin: PDF, tài liệu, bảng tính và tệp nén còn trong thùng rác hoặc thư mục ẩn.
+• Trả về chỗ cũ: đưa mục trong thùng rác Android về lại vị trí ban đầu.
+• Thùng rác đám mây: mở thùng rác của các dịch vụ lưu hình và lưu trữ đám mây ở cùng một nơi.
+• Lấy lại hàng loạt, lọc theo ngày, dung lượng hoặc nguồn. Giao diện tối và sáng.
+
+KÉT ẢNH
+Giữ riêng tư những gì đã lấy lại: két có mật mã, mở khóa bằng vân tay và mật mã riêng cho từng album. Ẩn hình và video khỏi thư viện, đưa trở lại bất cứ lúc nào, hoặc khóa toàn bộ ứng dụng.
+
+ĐỊNH DẠNG
+Hình: JPG, PNG, HEIC, WebP, GIF, DNG. Video: MP4, MOV, 3GP, MKV, WebM. Âm thanh: MP3, M4A, AMR, OGG, WAV. Tập tin: PDF, DOC, XLS, PPT, ZIP.
+
+ĐIỀU LẤY LẠI ĐƯỢC VÀ KHÔNG ĐƯỢC
+Trên bộ nhớ trong của điện thoại, khi một tập tin đã biến mất khỏi mọi thùng rác và bộ nhớ đệm, Android xóa vùng nhớ của nó và không ứng dụng nào lấy lại được; ảnh đã xóa vĩnh viễn kiểu này không thể quay về. Thẻ nhớ thì khác: tập tin bị xóa vẫn nằm đó cho đến khi tập tin mới chiếm chỗ. Ứng dụng cho thấy chính xác những gì còn tồn tại, để bạn lấy lại hình cũ vẫn còn và thôi tìm những tấm không còn nữa. Ở đây, khôi phục dữ liệu hình nghĩa là tập tin thật mà bạn mở được.
+
+RIÊNG TƯ VÀ MIỄN PHÍ
+• Không quảng cáo, không mua trong ứng dụng, không tài khoản, không theo dõi.
+• Không có quyền truy cập internet: không gì rời khỏi điện thoại qua ứng dụng này.
+• Không bao giờ sửa hay xóa thứ nó tìm thấy; nó lưu bản sao mới do bạn chọn.
+• Quyền truy cập mọi tệp chỉ dùng để đọc thùng rác, bộ nhớ đệm và thư mục ẩn.
+• Giao diện ứng dụng bằng tiếng Anh.
+
+MẸO
+• Quét sớm sau khi xóa: hầu hết điện thoại tự dọn thùng rác sau khoảng 30 ngày.
+• Tháo thẻ nhớ khỏi máy ảnh và quét trước khi chụp tiếp.
+• Nếu quét nhanh không thấy gì, hãy thử quét sâu, quét thẻ nhớ và thùng rác đám mây.
+
+Dành cho ai lỡ xóa nhầm hình, dọn sạch thư viện do sơ ý hay định dạng thẻ nhớ: công cụ riêng tư để lấy lại hình, video, âm thanh và tài liệu từ thùng rác. Bạn đang tìm phần mềm khôi phục ảnh đã xóa trên điện thoại, thùng rác cho hình bị xóa, hay cách khôi phục video đã xóa mà không có quảng cáo? Mở Photos Recovery và chạm Start recovery.

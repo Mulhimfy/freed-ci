@@ -1,0 +1,47 @@
+Saklamak istediğiniz fotoğrafı mı sildiniz? Photos Recovery telefonunuzda neyin kaldığını gösterir ve geri getirir: silinen fotoğrafları kurtarma, silinen fotoğraf ve videoları geri yükleme, kaybolduğunu sandığınız resimleri bulma. Ücretsiz, reklamsız, hesap gerektirmez.
+
+Bu fotoğraf kurtarma uygulaması silinen dosyaların beklediği yerlere bakar: telefonun çöp kutusu, galerinizin veya dosya yöneticinizin geri dönüşüm kutusu, küçük resim önbellekleri, diğer uygulamaların sakladığı gizli kopyalar ve hafıza kartları. İnternetsiz çalışır; seçtiklerinizi galerinize ya da özel bir kasaya kaydeder.
+
+NEREYE BAKAR
+• Çöp kutuları: Android'inki, galeri ve dosya yöneticisi kutuları; her öğenin silinmesine kalan günle.
+• Küçük resimler: telefonun resimlerinizden yaptığı küçük kopyalar. Asıl dosya silinse de çoğu zaman kalır ve resimleri onlardan kurtarabilirsiniz.
+• Gizli kopyalar: sohbet ve sosyal medya uygulamalarının galeride görünmeyen klasörlerde tuttuğu fotoğraf ve videolar.
+• Uygulamaların içi: Shizuku ile (ücretsiz, root gerekmez) mesajlaşma, galeri ve tarayıcı uygulamalarının Android/data önbelleklerini de okur.
+• Yeniden oluşturma: derin tarama, önbellek dosyalarındaki resimleri bütün hâlinde yeniden oluşturur.
+• Hafıza kartları: USB kart okuyucuyla SD kart kurtarma. Kamera, dron ve telefonlardan silinen fotoğraf ve videolar, hızlı biçimlendirmeden sonra bile adlarıyla geri gelir.
+
+ÜÇ ADIMDA SİLİNEN FOTOĞRAFLARI GERİ GETİRME
+1. Start recovery'ye dokunun, Photos, Videos, Audio veya Files'ı seçin. Hızlı tarama bir dakika kadar sürer; derin tarama daha derine iner.
+2. Her bulguyu önizleyin: yakınlaştırın, tarih, boyut ve bulunduğu yere bakın.
+3. Seçin ve Recover'a dokunun. Kopyalar galeride yeni bir albüme gider.
+
+FOTOĞRAF KURTARMA VE DAHA FAZLASI
+• Video kurtarma: silinen videoları kaydetmeden önce oynatın.
+• Ses kurtarma: sesli notlar ve kayıtlar.
+• Dosya kurtarma: hâlâ bir çöp kutusunda veya gizli klasörde duran PDF, belge, tablo ve arşivler.
+• Yerine koy: Android çöp kutusundaki öğeleri eski yerlerine gönderin.
+• Bulut çöp kutuları: fotoğraf ve depolama servislerinizin çöp kutularını tek yerden açın.
+• Toplu geri yükleme; tarihe, boyuta veya kaynağa göre filtreleme. Koyu ve açık tema.
+
+FOTOĞRAF KASASI
+Geri getirdiklerinizi gizli tutun: şifreli kasa, parmak iziyle kilit açma ve her albüm için ek şifre. Fotoğraf ve videoları galeriden gizleyin, istediğiniz zaman geri taşıyın ya da tüm uygulamayı kilitleyin.
+
+BİÇİMLER
+Fotoğraf: JPG, PNG, HEIC, WebP, GIF, DNG. Video: MP4, MOV, 3GP, MKV, WebM. Ses: MP3, M4A, AMR, OGG, WAV. Dosya: PDF, DOC, XLS, PPT, ZIP.
+
+NE KURTARILABİLİR, NE KURTARILAMAZ
+Telefonun kendi hafızasında bir dosya tüm çöp kutularından ve önbelleklerden çıkınca Android alanını siler, hiçbir uygulama onu geri getiremez. Hafıza kartları farklıdır: silinen dosyalar, yerini yeni dosyalar alana dek kalır. Uygulama neyin hâlâ orada olduğunu tam olarak gösterir; böylece var olan eski fotoğrafları kurtarır, olmayanları aramayı bırakırsınız. Burada resim kurtarma, açabileceğiniz gerçek dosyalar demektir.
+
+ÖZEL VE ÜCRETSİZ
+• Reklam yok, uygulama içi satın alma yok, hesap yok, takip yok.
+• İnternet izni yok: bu uygulamayla telefonunuzdan hiçbir şey çıkamaz.
+• Bulduğunu asla düzenlemez veya silmez; seçtiğiniz yeni kopyaları kaydeder.
+• Tüm dosyalara erişim yalnızca çöp kutularını, önbellekleri ve gizli klasörleri okumak içindir.
+• Uygulamanın kendisi İngilizcedir.
+
+İPUÇLARI
+• Sildikten sonra hemen tarayın: çoğu telefon çöp kutusunu yaklaşık 30 gün sonra boşaltır.
+• Hafıza kartını kameradan çıkarıp yeni çekimden önce tarayın.
+• Hızlı tarama bir şey bulamazsa derin taramayı, hafıza kartını ve bulut çöp kutularını deneyin.
+
+Yanlış resmi silen, galeriyi yanlışlıkla boşaltan ya da kartı biçimlendiren herkese: fotoğraf, video, ses ve belgeler için özel bir kurtarma aracı. Silinen fotoğrafları geri getirme, çöp kutusu geri yükleme ya da reklamsız bir dosya kurtarma aracı mı arıyorsunuz? Photos Recovery'yi açın ve Start recovery'ye dokunun.

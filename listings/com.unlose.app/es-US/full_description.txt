@@ -1,0 +1,47 @@
+¿Borraste una foto que querías conservar? Photos Recovery te muestra lo que sigue en tu teléfono y lo trae de vuelta: recuperar fotos borradas del móvil, restaurar fotos y videos eliminados y recuperar imágenes que creías perdidas. Gratis, sin anuncios, sin cuenta.
+
+Esta app de recuperación de fotos busca donde esperan los archivos eliminados: la papelera del teléfono, la papelera de reciclaje de tu galería o gestor de archivos, miniaturas en caché, copias ocultas de otras apps y tarjetas de memoria. Funciona sin internet y guarda lo que elijas en tu galería o en una bóveda privada.
+
+DÓNDE BUSCA
+• Papeleras: la de Android y las de tu galería o gestor de archivos, con los días que le quedan a cada elemento.
+• Miniaturas: copias pequeñas de tus imágenes. Suelen quedar tras borrar el original, y de ellas aún puedes recuperar imágenes.
+• Copias ocultas: fotos y videos que apps de chat y redes sociales guardan en carpetas que la galería no muestra.
+• Dentro de apps: con Shizuku (gratis, sin root) lee también las cachés de mensajería, galerías y navegadores en Android/data.
+• Imágenes reconstruidas: un escaneo profundo reconstruye imágenes completas dentro de archivos de caché.
+• Tarjetas de memoria: recuperación de tarjeta SD con un lector USB. Las fotos y videos borrados de cámaras, drones y teléfonos vuelven con su nombre, incluso tras un formateo rápido.
+
+RECUPERAR FOTOS BORRADAS EN TRES PASOS
+1. Toca Start recovery y elige Photos, Videos, Audio o Files. El escaneo rápido tarda un minuto; el profundo llega más lejos.
+2. Revisa cada hallazgo: zoom, fecha, tamaño y dónde se encontró.
+3. Selecciona y toca Recover. Las copias van a un álbum nuevo.
+
+RECUPERACIÓN DE FOTOS Y MÁS
+• Recuperar videos borrados: reprodúcelos antes de guardarlos.
+• Audio: notas de voz y grabaciones.
+• Recuperar archivos borrados: PDF, documentos, hojas de cálculo y comprimidos que siguen en una papelera o carpeta oculta.
+• Devolver: regresa elementos de la papelera de Android a su lugar.
+• Papeleras en la nube: abre en un solo lugar las de tus servicios de fotos y almacenamiento.
+• Restaura fotos en bloque y filtra por fecha, tamaño u origen. Tema oscuro y claro.
+
+BÓVEDA DE FOTOS
+Mantén en privado lo que recuperas: bóveda con código, desbloqueo con huella y un código extra para cualquier álbum. Oculta fotos y videos de tu galería, devuélvelos cuando quieras o bloquea toda la app.
+
+FORMATOS
+Fotos: JPG, PNG, HEIC, WebP, GIF, DNG. Videos: MP4, MOV, 3GP, MKV, WebM. Audio: MP3, M4A, AMR, OGG, WAV. Documentos: PDF, DOC, XLS, PPT, ZIP.
+
+LO QUE SÍ Y LO QUE NO SE PUEDE RECUPERAR
+En la memoria interna, cuando un archivo ya no está en ninguna papelera ni caché, Android borra su espacio y ninguna app puede recuperarlo. Las tarjetas de memoria son distintas: lo borrado sigue ahí hasta que archivos nuevos ocupan su espacio. La app muestra lo que aún existe: así puedes recuperar fotos antiguas que siguen ahí y dejar de buscar las que ya no están. Aquí, recuperar fotos eliminadas significa archivos reales que puedes abrir.
+
+PRIVADA Y GRATIS
+• Sin anuncios, sin compras en la app, sin cuenta, sin rastreo.
+• Sin permiso de internet: nada sale de tu teléfono por esta app.
+• Nunca edita ni borra lo que encuentra; guarda copias nuevas que tú eliges.
+• El acceso a todos los archivos solo sirve para leer papeleras, cachés y carpetas ocultas.
+• La app está en inglés.
+
+CONSEJOS
+• Escanea pronto: la mayoría de los teléfonos vacían la papelera tras unos 30 días.
+• Saca la tarjeta de la cámara y escanéala antes de tomar más fotos.
+• Si el escaneo rápido no encuentra nada, prueba el profundo, la tarjeta de memoria y tus papeleras en la nube.
+
+Para quien borró la foto equivocada, vació la galería o formateó una tarjeta por error: una herramienta privada para recuperar fotos, videos, audio y documentos. ¿Buscas cómo recuperar fotos y videos eliminados, una papelera de reciclaje para imágenes borradas o recuperar fotos perdidas sin anuncios? Abre Photos Recovery y toca Start recovery.

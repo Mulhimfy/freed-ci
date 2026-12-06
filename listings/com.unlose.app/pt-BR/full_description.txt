@@ -1,0 +1,47 @@
+Apagou uma foto que queria guardar? O Photos Recovery mostra o que ainda está no seu celular e traz de volta: recuperar fotos apagadas, restaurar fotos e vídeos excluídos e recuperar imagens que você achava perdidas. Grátis, sem anúncios, sem conta.
+
+Este app de recuperação de fotos procura onde os arquivos apagados esperam: a lixeira do celular, a lixeira da galeria ou do gerenciador de arquivos, miniaturas em cache, cópias ocultas de outros apps e cartões de memória. Funciona sem internet e salva o que você escolher na galeria ou em um cofre privado.
+
+ONDE ELE PROCURA
+• Lixeiras: a do Android e as da galeria ou do gerenciador de arquivos, com os dias que faltam para cada item sumir.
+• Miniaturas: cópias pequenas das suas imagens. Costumam ficar após apagar o original, e delas ainda dá para recuperar imagens.
+• Cópias ocultas: fotos e vídeos que apps de conversa e redes sociais guardam em pastas que a galeria não mostra.
+• Dentro dos apps: com o Shizuku (grátis, sem root) também lê os caches de mensageiros, galerias e navegadores em Android/data.
+• Imagens reconstruídas: a varredura profunda reconstrói imagens inteiras guardadas dentro de arquivos de cache.
+• Cartões de memória: recuperação de cartão SD com um leitor USB. Fotos e vídeos apagados de câmeras, drones e celulares voltam com o nome, mesmo após formatação rápida.
+
+RECUPERAR FOTOS APAGADAS EM TRÊS PASSOS
+1. Toque em Start recovery e escolha Photos, Videos, Audio ou Files. A varredura rápida leva um minuto; a profunda vai mais longe.
+2. Confira cada achado: dê zoom, veja data, tamanho e onde foi encontrado.
+3. Selecione e toque em Recover. As cópias vão para um álbum novo na galeria.
+
+RECUPERAÇÃO DE FOTOS E MAIS
+• Recuperar vídeos apagados: assista antes de salvar.
+• Áudio: mensagens de voz e gravações.
+• Recuperar arquivos excluídos: PDFs, documentos, planilhas e compactados ainda numa lixeira ou pasta oculta.
+• Devolver: mande itens da lixeira do Android de volta para onde estavam.
+• Lixeiras na nuvem: abra num só lugar as lixeiras dos seus serviços de fotos e armazenamento.
+• Restaure fotos em lote e filtre por data, tamanho ou origem. Tema escuro e claro.
+
+COFRE DE FOTOS
+Guarde em sigilo o que recuperar: cofre com senha, desbloqueio por digital e uma senha extra para qualquer álbum. Esconda fotos e vídeos da galeria, devolva quando quiser ou bloqueie o app inteiro.
+
+FORMATOS
+Fotos: JPG, PNG, HEIC, WebP, GIF, DNG. Vídeos: MP4, MOV, 3GP, MKV, WebM. Áudio: MP3, M4A, AMR, OGG, WAV. Documentos: PDF, DOC, XLS, PPT, ZIP.
+
+O QUE DÁ E O QUE NÃO DÁ PARA RECUPERAR
+Na memória interna, quando um arquivo já saiu de todas as lixeiras e caches, o Android apaga o espaço dele e nenhum app consegue recuperá-lo. Cartões de memória são diferentes: o que foi apagado continua lá até que arquivos novos ocupem o espaço. O app mostra o que ainda existe: assim você pode recuperar fotos antigas que ainda estão lá e parar de procurar as que não estão. Aqui, recuperar fotos excluídas significa arquivos reais que você pode abrir.
+
+PRIVADO E GRÁTIS
+• Sem anúncios, sem compras no app, sem conta, sem rastreamento.
+• Sem permissão de internet: nada sai do seu celular por este app.
+• Nunca edita nem apaga o que encontra; salva cópias novas que você escolhe.
+• O acesso a todos os arquivos serve só para ler lixeiras, caches e pastas ocultas.
+• O app está em inglês.
+
+DICAS
+• Faça a varredura logo: a maioria dos celulares esvazia a lixeira depois de uns 30 dias.
+• Tire o cartão da câmera e faça a varredura antes de fotografar de novo.
+• Se a varredura rápida não achar nada, tente a profunda, o cartão de memória e suas lixeiras na nuvem.
+
+Para quem apagou a foto errada, esvaziou a galeria ou formatou um cartão sem querer: uma ferramenta privada para recuperar fotos, vídeos, áudios e documentos da lixeira. Procurando como recuperar fotos e vídeos apagados do celular, uma lixeira para imagens excluídas ou um jeito de recuperar fotos perdidas sem anúncios? Abra o Photos Recovery e toque em Start recovery.

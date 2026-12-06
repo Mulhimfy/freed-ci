@@ -1,0 +1,47 @@
+Ein Foto gelöscht, das du behalten wolltest? Photos Recovery zeigt, was noch auf deinem Handy ist, und holt es zurück: gelöschte Fotos wiederherstellen, Fotos samt Videos zurückholen, verloren geglaubte Bilder retten. Kostenlos, ohne Werbung, ohne Konto.
+
+Diese App zur Fotowiederherstellung sucht dort, wo gelöschte Dateien warten: im Papierkorb des Handys, der Galerie oder des Dateimanagers, in Miniaturansichten im Cache, in versteckten Kopien anderer Apps, auf Speicherkarten. Sie arbeitet offline, deine Auswahl landet in der Galerie oder einem privaten Tresor.
+
+WO SIE SUCHT
+• Papierkörbe: von Android, Galerie oder Dateimanager, mit den Tagen, die jedem Element bleiben.
+• Miniaturansichten: kleine Kopien deiner Bilder. Sie überleben oft das Original, daraus lassen sich noch Bilder retten.
+• Versteckte Kopien: Fotos, Videos, die Chat- oder Social-Apps in Ordnern ablegen, welche die Galerie nicht zeigt.
+• In Apps: mit Shizuku (kostenlos, ohne Root) liest sie auch Caches von Messengern, Galerien, Browsern in Android/data.
+• Rekonstruierte Bilder: der Tiefenscan setzt ganze Bilder aus Cache-Dateien wieder zusammen.
+• Speicherkarten: SD-Karten-Wiederherstellung per USB-Kartenleser. Gelöschte Fotos oder Videos von Kameras, Drohnen, Handys kommen mit Namen zurück, auch nach einer Schnellformatierung.
+
+GELÖSCHTE FOTOS WIEDERHERSTELLEN IN DREI SCHRITTEN
+1. Tippe auf Start recovery, wähle Photos, Videos, Audio oder Files. Ein Schnellscan dauert etwa eine Minute; der Tiefenscan sucht weiter.
+2. Prüfe jeden Fund in der Vorschau: zoomen, Datum, Größe, Fundort.
+3. Auswählen, auf Recover tippen. Die Kopien landen in einem neuen Album.
+
+FOTO-WIEDERHERSTELLUNG UND MEHR
+• Videos wiederherstellen: gelöschte Clips vor dem Speichern abspielen.
+• Audio: Sprachnachrichten, Aufnahmen.
+• Dateien wiederherstellen: PDFs, Dokumente, Tabellen, Archive, noch in einem Papierkorb oder versteckten Ordner.
+• Zurücklegen: Elemente aus dem Android-Papierkorb an ihren alten Ort schicken.
+• Cloud-Papierkörbe: deine Foto- oder Speicherdienste an einem Ort öffnen.
+• Viele Bilder auf einmal zurückholen, nach Datum, Größe oder Quelle filtern. Dunkles oder helles Design.
+
+FOTO-TRESOR
+Halte privat, was du zurückholst: Tresor mit Code, Entsperren per Fingerabdruck, Extra-Code für jedes Album. Verstecke Fotos oder Videos vor der Galerie, hole sie jederzeit zurück oder sperre die ganze App.
+
+FORMATE
+Fotos: JPG, PNG, HEIC, WebP, GIF, DNG. Videos: MP4, MOV, 3GP, MKV, WebM. Audio: MP3, M4A, AMR, OGG, WAV. Dateien: PDF, DOC, XLS, PPT, ZIP.
+
+WAS ZURÜCKKOMMT, WAS NICHT
+Im internen Speicher gilt: Ist eine Datei aus jedem Papierkorb samt Cache verschwunden, löscht Android ihren Platz, keine App kann sie zurückholen. Speicherkarten sind anders: Gelöschtes bleibt dort, bis neue Dateien den Platz einnehmen. Die App zeigt genau, was noch da ist: So kannst du alte Fotos wiederherstellen, die noch existieren, statt nach verlorenen zu suchen. Bildwiederherstellung heißt hier: echte Dateien, die du öffnen kannst.
+
+PRIVAT UND KOSTENLOS
+• Keine Werbung, keine In-App-Käufe, kein Konto, kein Tracking.
+• Keine Internet-Berechtigung: Über diese App verlässt nichts dein Handy.
+• Sie ändert oder löscht nie, was sie findet; sie speichert neue Kopien deiner Wahl.
+• Zugriff auf alle Dateien dient nur zum Lesen von Papierkörben, Caches, versteckten Ordnern.
+• Die App selbst ist auf Englisch.
+
+TIPPS
+• Scanne bald: Die meisten Handys leeren den Papierkorb nach etwa 30 Tagen.
+• Nimm die Karte aus der Kamera, scanne sie, bevor du weiter fotografierst.
+• Findet der Schnellscan nichts: Tiefenscan, Speicherkarte, Cloud-Papierkörbe probieren.
+
+Für alle, die das falsche Bild gelöscht, die Galerie versehentlich geleert oder eine Karte formatiert haben: ein privates Werkzeug für Fotos, Videos, Audio, Dokumente. Du suchst, wie du gelöschte Fotos und Videos wiederherstellen kannst, einen Papierkorb für gelöschte Bilder oder eine Datenrettung ohne Werbung? Öffne Photos Recovery, tippe auf Start recovery.

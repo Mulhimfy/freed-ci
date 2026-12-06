@@ -1,0 +1,47 @@
+Tidak sengaja menghapus foto penting? Photos Recovery menunjukkan apa yang masih tersisa di ponsel lalu mengembalikannya: kembalikan foto terhapus, pulihkan foto serta video, dan temukan lagi gambar yang Anda kira hilang. Gratis, tanpa iklan, tanpa akun.
+
+Aplikasi pemulihan foto ini mencari di tempat file terhapus menunggu: tempat sampah ponsel, recycle bin galeri atau pengelola file, cache thumbnail, salinan tersembunyi dari aplikasi lain, juga kartu memori. Bekerja offline, hasil pilihan Anda disimpan ke galeri atau brankas pribadi.
+
+TEMPAT YANG DIPERIKSA
+• Tempat sampah: milik Android, galeri, atau pengelola file, dengan sisa hari sebelum tiap item dikosongkan.
+• Thumbnail: salinan kecil gambar buatan ponsel. Sering tersisa setelah aslinya dihapus, jadi gambar tetap bisa dipulihkan darinya.
+• Salinan tersembunyi: foto serta video simpanan aplikasi chat atau media sosial di folder yang tak tampil di galeri.
+• Di dalam aplikasi: dengan Shizuku (gratis, tanpa root) ia juga membaca cache aplikasi pesan, galeri, browser di Android/data.
+• Gambar dibangun ulang: pemindaian mendalam menyusun kembali gambar utuh dari dalam file cache.
+• Kartu memori: pemulihan kartu SD lewat pembaca kartu USB. Gambar serta video terhapus dari kamera, drone, atau ponsel kembali dengan namanya, bahkan setelah format cepat.
+
+KEMBALIKAN FOTO TERHAPUS DALAM TIGA LANGKAH
+1. Ketuk Start recovery, pilih Photos, Videos, Audio, atau Files. Pemindaian cepat butuh sekitar semenit; yang mendalam mencari lebih jauh.
+2. Periksa tiap temuan: perbesar, cek tanggal, ukuran, lokasi asalnya.
+3. Pilih, ketuk Recover. Salinannya masuk ke album baru di galeri.
+
+PEMULIHAN FOTO DAN LAINNYA
+• Pemulihan video: putar video terhapus sebelum disimpan.
+• Audio: pesan suara, rekaman.
+• Pemulihan file: PDF, dokumen, spreadsheet, arsip yang masih ada di tempat sampah atau folder tersembunyi.
+• Kembalikan ke asal: kirim item dari tempat sampah Android kembali ke lokasinya.
+• Sampah cloud: buka tempat sampah layanan foto serta penyimpanan cloud di satu layar.
+• Pulihkan banyak sekaligus, saring menurut tanggal, ukuran, atau sumber. Tema gelap atau terang.
+
+BRANKAS FOTO
+Jaga kerahasiaan hasil pemulihan: brankas berkode sandi, buka dengan sidik jari, plus sandi tambahan untuk album mana pun. Sembunyikan foto serta video dari galeri, kembalikan kapan saja, atau kunci seluruh aplikasi.
+
+FORMAT
+Foto: JPG, PNG, HEIC, WebP, GIF, DNG. Video: MP4, MOV, 3GP, MKV, WebM. Audio: MP3, M4A, AMR, OGG, WAV. File: PDF, DOC, XLS, PPT, ZIP.
+
+YANG BISA DAN TIDAK BISA DIPULIHKAN
+Di memori internal, begitu file hilang dari semua tempat sampah serta cache, Android menghapus ruangnya, tidak ada aplikasi yang bisa mengembalikannya. Foto terhapus permanen seperti ini tidak bisa kembali. Kartu memori berbeda: file terhapus tetap ada sampai ruangnya terisi file baru. Aplikasi ini menunjukkan apa yang masih ada, jadi Anda bisa mengembalikan foto lama yang masih tersisa lalu berhenti mencari sisanya. Di sini, pemulihan gambar berarti file nyata yang bisa dibuka.
+
+PRIBADI DAN GRATIS
+• Tanpa iklan, tanpa pembelian dalam aplikasi, tanpa akun, tanpa pelacakan.
+• Tanpa izin internet: tidak ada data keluar dari ponsel lewat aplikasi ini.
+• Tak pernah mengubah atau menghapus temuannya; ia menyimpan salinan baru pilihan Anda.
+• Akses semua file hanya dipakai untuk membaca tempat sampah, cache, serta folder tersembunyi.
+• Aplikasi ini berbahasa Inggris.
+
+TIPS
+• Pindai segera: kebanyakan ponsel mengosongkan tempat sampah setelah sekitar 30 hari.
+• Keluarkan kartu dari kamera, pindai sebelum memotret lagi.
+• Jika pemindaian cepat tak menemukan apa pun, coba yang mendalam, kartu memori, juga sampah cloud.
+
+Untuk Anda yang salah menghapus gambar, tanpa sengaja mengosongkan galeri, atau memformat kartu: alat pemulihan privat untuk foto, video, audio, dokumen. Mencari cara mengembalikan foto yang terhapus, recycle bin untuk gambar, atau pemulihan foto dan video terhapus tanpa iklan? Buka Photos Recovery, ketuk Start recovery.
