@@ -1,0 +1,53 @@
+Die meisten Handys geben dir von allem nur eins. Private Space gibt dir ein zweites Handy, versteckt in deinem.
+
+Dual Apps und Apps verstecken in einem: App klonen, um zwei Konten nebeneinander zu nutzen, und dann mit einem Tippen vom Startbildschirm verschwinden lassen. Es baut auf Androids eigenem Arbeitsprofil auf, darum läuft jede Kopie mit voller Geschwindigkeit, und Private Space selbst hat keinen Internetzugriff.
+
+DUAL APPS FÜR ZWEI KONTEN
+Füge eine installierte App hinzu und sie bekommt eine neue, getrennte Kopie. Melde dich mit einem zweiten Konto an und lass beide gleichzeitig offen.
+• Doppelte Apps zum Chatten: eine zweite Nummer im Messenger, ein Arbeits- und ein privates Konto.
+• Zweiter Bereich für Spiele: ein zweites Spielkonto mit eigenem Fortschritt.
+• Mehrere Konten für Social Media, Shopping, Banking oder E-Mail, jede Kopie mit eigenen Daten.
+• Klone, was schon auf dem Handy ist, oder öffne drinnen den Play Store und installiere, was nur dort leben soll.
+
+APPS VERSTECKEN MIT EINEM TIPPEN
+Schalte Hide space ein und alles darin verschwindet. Versteckte Apps verlassen Startbildschirm und App-Übersicht, laufen nicht mehr und senden keine Benachrichtigungen, bis du sie wieder zeigst.
+• Eine App verstecken oder alle auf einmal.
+• Öffne eine versteckte App bei Bedarf von hier; wenn du zurückkommst, verschwindet sie wieder.
+• Ein Tippen in den Schnelleinstellungen versteckt alles.
+• Versteckte Apps behalten all ihre Daten.
+
+EIN PRIVATER BEREICH NUR FÜR DICH
+Sperre mit einer PIN und entsperre mit Fingerabdruck oder Gesicht, sofort oder ein paar Minuten nach dem Verlassen. Ohne deine PIN kann niemand sehen oder zurückholen, was du versteckt hast.
+
+SO FUNKTIONIERT ES
+Android kann einen zweiten Satz Apps in einem getrennten Arbeitsprofil halten, dieselbe Funktion, mit der Firmen Arbeits-Apps abtrennen. Private Space richtet es in etwa dreißig Sekunden für dich ein, mit klaren Schaltern. Kein Root, kein Emulator: kein Ruckeln, kein Akkufresser. Kopien tragen Androids kleines Aktenkoffer-Symbol, damit du immer weißt, welche du gerade nutzt.
+
+PRIVAT VON GRUND AUF
+• Keine Internet-Berechtigung: Die App kann nichts irgendwohin senden.
+• Kein Konto, keine Werbung, kein Tracking, keine Analysen.
+• Deine PIN wird nur als geschützter Hash auf deinem Handy gespeichert.
+• Jederzeit löschbar, Android entfernt es samt Inhalt. Deine persönliche Seite bleibt unberührt.
+
+FUNKTIONEN
+• App klonen und Dual Apps für zwei Konten.
+• Apps einzeln verstecken oder den ganzen privaten Bereich verschwinden lassen.
+• Fotos, Dateien und Links zwischen beiden Seiten teilen.
+• App-Sperre mit PIN, Fingerabdruck oder Gesicht, Kachel in den Schnelleinstellungen.
+
+WOFÜR MAN ES NUTZT
+• Eine zweite Nummer für die Arbeit: die Arbeitskopie um sechs verstecken, um neun wieder zeigen.
+• Apps, die du nicht auf einem gemeinsamen Familienhandy oder Tablet lassen willst.
+
+FRAGEN
+• Wird mein Handy langsamer? Nein. Kopien laufen nativ im Arbeitsprofil von Android, nicht in einem Emulator.
+• Bekomme ich Benachrichtigungen von Kopien? Ja, solange sie sichtbar sind. Versteckte bleiben still.
+• Was passiert mit meinen Daten beim Deinstallieren? Lösche zuerst den Bereich in den Einstellungen; Android entfernt dann jede Kopie samt Dateien.
+
+GUT ZU WISSEN
+• Benötigt Android 9 oder neuer. Manche Handys (einige Android-Go-Modelle) haben kein Arbeitsprofil; Google Play zeigt die App nur auf Handys, die es unterstützen.
+• Android erlaubt ein Arbeitsprofil pro Handy. Hat deins schon eins von Arbeit oder Schule, entferne es zuerst.
+• Wie ein sicherer Ordner ist es getrennt: Kopien haben eigenen Speicher, eigenen Kontaktzugriff und eigene Einstellungen.
+• Die App selbst ist auf Englisch.
+• Nicht verbunden mit den Apps, die du klonst.
+
+Für alle, die auf dem Handy eine eigene kleine Ecke wollen. Richte deinen privaten Bereich ein, füge die erste App hinzu und entscheide, was sichtbar bleibt.

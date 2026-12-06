@@ -1,0 +1,53 @@
+Un téléphone vous donne un seul exemplaire de tout. Private Space vous donne un deuxième téléphone, caché dans le vôtre.
+
+C'est une double application et un outil pour masquer des applications, en un seul : cloner une application pour utiliser deux comptes côte à côte, puis la cacher de l'écran d'accueil d'un seul geste. Il repose sur le profil professionnel d'Android : chaque copie tourne à pleine vitesse, et l'appli n'a aucun accès à internet.
+
+DOUBLE APPLICATION POUR DEUX COMPTES
+Ajoutez une appli installée et elle reçoit une copie séparée. Connectez un deuxième compte et gardez les deux ouverts en même temps.
+• Double compte pour la messagerie : un deuxième numéro, un compte pro et un compte perso.
+• Double espace pour les jeux : un deuxième compte de jeu avec sa propre progression.
+• Plusieurs comptes pour réseaux sociaux, achats, banque ou e-mails, chaque copie avec ses données.
+• Clonez ce qui est déjà installé, ou ouvrez le Play Store à l'intérieur et installez ce qui ne doit vivre que là.
+
+CACHER UNE APPLICATION D'UN GESTE
+Activez Hide space et tout ce qu'il contient disparaît. Les applications cachées quittent l'écran d'accueil et le tiroir d'applis, s'arrêtent et n'envoient plus de notifications, jusqu'à ce que vous les réaffichiez.
+• Masquez une appli, ou tout d'un coup.
+• Ouvrez une appli cachée d'ici quand il le faut ; elle se cache de nouveau à votre retour.
+• Un geste dans les Réglages rapides cache tout.
+• Les applications cachées gardent toutes leurs données.
+
+UN ESPACE SECRET QUE VOUS SEUL OUVREZ
+Verrouillez par code PIN, ouvrez par empreinte ou visage, tout de suite ou quelques minutes après. Sans votre code, personne ne peut voir ni faire revenir ce que vous avez caché.
+
+COMMENT ÇA MARCHE
+Android sait garder un deuxième jeu d'applis dans un profil professionnel séparé, la fonction des entreprises pour isoler les applis de travail. Private Space le crée pour vous en une trentaine de secondes, avec des réglages clairs. Ni root ni émulation : pas de lag, pas de batterie vidée. Les copies portent le petit badge mallette d'Android, pour toujours savoir laquelle vous utilisez.
+
+PRIVÉ DÈS LA CONCEPTION
+• Aucune autorisation internet : rien ne peut être envoyé nulle part.
+• Pas de compte, pas de pub, pas de pistage, pas de statistiques.
+• Votre code PIN est stocké seulement sous forme de hash protégé sur le téléphone.
+• Supprimez-le quand vous voulez et Android l'efface avec tout son contenu. Votre côté personnel n'est jamais touché.
+
+FONCTIONS
+• Cloner application et double application pour deux comptes.
+• Masquer les applis une à une, ou faire disparaître tout l'espace caché.
+• Partager photos, fichiers et liens entre les deux côtés.
+• Verrou par PIN, empreinte ou visage, et tuile dans les Réglages rapides.
+
+À QUOI ÇA SERT
+• Un deuxième numéro pour le travail : cachez la copie pro à 18 h, affichez-la à 21 h.
+• Des applis à ne pas laisser sur un téléphone ou une tablette de famille.
+
+QUESTIONS
+• Mon téléphone sera-t-il ralenti ? Non. Les copies tournent nativement dans le profil professionnel, pas dans un émulateur.
+• Les copies envoient-elles des notifications ? Oui, tant qu'elles sont visibles. Les cachées restent muettes.
+• Et mes données si je désinstalle ? Supprimez d'abord l'espace dans les Paramètres ; Android efface alors chaque copie et ses fichiers.
+
+BON À SAVOIR
+• Android 9 ou plus récent requis. Certains téléphones (quelques modèles Android Go) n'ont pas de profil professionnel ; Google Play n'affiche l'appli que sur les téléphones compatibles.
+• Android autorise un seul profil professionnel par téléphone. Si le vôtre en a déjà un (travail, école), supprimez-le d'abord.
+• Comme un dossier sécurisé, c'est séparé : les copies ont leur propre stockage, accès aux contacts et réglages.
+• L'application elle-même est en anglais.
+• Sans lien avec les applis que vous clonez.
+
+Pour avoir un petit coin à soi dans son téléphone : créez votre espace privé, ajoutez une appli et décidez de ce qui reste visible.

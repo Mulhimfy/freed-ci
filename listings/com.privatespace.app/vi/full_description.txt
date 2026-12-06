@@ -1,0 +1,54 @@
+Hầu hết điện thoại chỉ cho bạn một bản của mọi thứ. Private Space cho bạn chiếc điện thoại thứ hai, giấu ngay bên trong máy của bạn.
+
+Đây là ứng dụng kép và công cụ ẩn ứng dụng trong một: nhân bản ứng dụng để dùng hai tài khoản song song, rồi ẩn app khỏi màn hình chính chỉ với một chạm. Mọi thứ chạy trên hồ sơ công việc có sẵn của Android, nên mỗi bản sao chạy với tốc độ đầy đủ, và bản thân Private Space không có quyền truy cập internet.
+
+ỨNG DỤNG KÉP CHO HAI TÀI KHOẢN
+Thêm bất kỳ app nào đã cài và nó có một bản sao mới, tách biệt. Đăng nhập tài khoản thứ hai và mở cả hai cùng lúc.
+• Nhắn tin: số thứ hai trong ứng dụng chat, một tài khoản công việc và một tài khoản cá nhân.
+• Không gian kép cho game: tài khoản game thứ hai với tiến trình riêng.
+• Nhiều tài khoản cho mạng xã hội, mua sắm, ngân hàng hay email, mỗi bản sao có dữ liệu riêng.
+• Nhân bản những gì đã có trên máy, hoặc mở Play Store bên trong và cài những thứ chỉ nên nằm ở đó.
+
+ẨN ỨNG DỤNG CHỈ VỚI MỘT CHẠM
+Bật Hide space và mọi thứ bên trong biến mất. App bị ẩn rời khỏi màn hình chính và ngăn kéo ứng dụng, ngừng chạy và không gửi thông báo, cho đến khi bạn hiện lại.
+• Ẩn app từng cái một, hoặc tất cả cùng lúc.
+• Mở app đã ẩn từ đây khi cần; nó tự ẩn lại khi bạn quay về.
+• Một chạm trong Cài đặt nhanh ẩn tất cả, từ bất kỳ màn hình nào.
+• App bị ẩn vẫn giữ nguyên dữ liệu khi không hiển thị.
+
+KHÔNG GIAN RIÊNG TƯ CHỈ BẠN MỞ ĐƯỢC
+Khóa bằng mã PIN, mở bằng vân tay hoặc khuôn mặt. Chọn khóa ngay hoặc vài phút sau khi bạn rời đi. Thiếu PIN của bạn, chẳng ai xem được hay đưa lại những gì bạn đã giấu.
+
+CÁCH HOẠT ĐỘNG
+Android có thể giữ bộ app thứ hai trong một hồ sơ công việc riêng, cũng là tính năng các công ty dùng để tách app công việc. Private Space tạo hồ sơ đó cho bạn trong khoảng ba mươi giây và cho bạn các nút điều khiển rõ ràng. Không cần root hay giả lập: mượt mà, chẳng hao pin. Bản sao bên trong mang huy hiệu chiếc cặp nhỏ của Android, để bạn luôn biết mình đang dùng bản nào.
+
+RIÊNG TƯ TỪ THIẾT KẾ
+• Không có quyền internet: chẳng thể gửi gì ra ngoài.
+• Chẳng cần tài khoản, chẳng quảng cáo, theo dõi hay phân tích.
+• Mã PIN chỉ được lưu dưới dạng hash bảo vệ trên điện thoại của bạn.
+• Xóa bất cứ lúc nào, Android sẽ gỡ nó cùng mọi thứ bên trong. Phần cá nhân của bạn không bao giờ bị động đến.
+
+TÍNH NĂNG
+• Nhân bản ứng dụng và ứng dụng kép cho hai tài khoản.
+• Ẩn từng app, hoặc làm cả không gian ẩn biến mất.
+• Chia sẻ ảnh, tệp và liên kết giữa hai bên khi bạn muốn.
+• Khóa ứng dụng bằng PIN, vân tay hoặc khuôn mặt, cùng ô Cài đặt nhanh.
+
+MỌI NGƯỜI DÙNG ĐỂ LÀM GÌ
+• Số nhắn tin thứ hai cho công việc để buổi tối yên tĩnh: ẩn bản công việc lúc sáu giờ, hiện lại lúc chín giờ.
+• Tài khoản game mới mà không ai khác trên máy mở được.
+• Những app bạn không muốn để trên điện thoại hay máy tính bảng dùng chung trong gia đình.
+
+CÂU HỎI
+• Có làm máy chậm không? Không. Bản sao chạy trực tiếp trong hồ sơ công việc của Android, không qua trình giả lập.
+• Bản sao có gửi thông báo không? Có, khi đang hiển thị. App bị ẩn sẽ im lặng.
+• Dữ liệu ra sao nếu gỡ cài đặt? Hãy xóa không gian trong Cài đặt trước; Android sẽ xóa mọi bản sao và tệp của chúng.
+
+NÊN BIẾT
+• Cần Android 9 trở lên. Một số máy (vài mẫu Android Go) không có hồ sơ công việc; Google Play chỉ hiện ứng dụng trên máy hỗ trợ.
+• Android chỉ cho phép một hồ sơ công việc trên mỗi máy. Nếu máy bạn đã có một hồ sơ từ công ty hay trường học, hãy gỡ nó trước.
+• Giống như một thư mục bảo mật, nó tách biệt: bản sao bên trong có bộ nhớ, quyền truy cập danh bạ và cài đặt riêng.
+• Bản thân ứng dụng dùng tiếng Anh.
+• Không liên kết với bất kỳ app nào bạn nhân bản.
+
+Dành cho người muốn điện thoại có một góc nhỏ của riêng mình: tài khoản thứ hai ở đây, trò chơi riêng ở kia. Hãy tạo không gian riêng tư của bạn, thêm app đầu tiên và quyết định điều gì được hiển thị.

@@ -1,0 +1,54 @@
+Çoğu telefon size her şeyden bir tane verir. Private Space ise telefonunuzun içinde gizli, ikinci telefon verir.
+
+Çift uygulama ve uygulama gizleyici bir arada: uygulama klonlama sayesinde iki hesap yan yana çalışır; sonra tek dokunuşla hepsini ana ekrandan kaldırın. Android'in kendi iş profili üzerinde çalışır, bu yüzden her kopya tam hızda çalışır ve bu araç internete hiç erişemez.
+
+İKİ HESAP İÇİN ÇİFT UYGULAMA
+Telefonunuzda yüklü olan herhangi bir şeyi ekleyin, yeni, ayrı kopyası oluşsun. İkinci hesapla giriş yapın ve ikisini aynı anda açık tutun.
+• Sohbet için çift hesap: mesajlaşmada ikinci numara, iş hesabı ve kişisel hesap.
+• Oyunlar için ikinci alan: kendi ilerlemesi olan ikinci oyun hesabı.
+• Sosyal medya, alışveriş, banka veya e-posta için birden fazla hesap, her kopyanın kendi verisiyle.
+• Telefonunuzdakileri klonlayın ya da içeride Play Store'u açıp yalnızca orada durması gerekenleri yükleyin.
+
+TEK DOKUNUŞLA UYGULAMA GİZLEME
+Hide space'i açın, içerideki her şey kaybolsun. Gizli uygulamalar ana ekrandan ve uygulama çekmecesinden çıkar, çalışmayı durdurur ve bildirim göndermez, siz yeniden gösterene kadar.
+• Uygulama gizle: tek birini ya da hepsini birden.
+• Gerektiğinde gizli bir kopyayı buradan açın; geri döndüğünüzde yeniden gizlenir.
+• Hızlı Ayarlar'da tek dokunuş, her ekrandan hepsini gizler.
+• Gizli uygulamalar görünmezken tüm verilerini korur.
+
+YALNIZCA SİZİN AÇABİLDİĞİNİZ GİZLİ ALAN
+PIN ile kilitleyin, parmak izi veya yüzünüzle açın. Hemen ya da çıktıktan birkaç dakika sonra kilitlenmesini seçin. PIN'iniz olmadan kimse gizlediklerinizi göremez ve geri getiremez.
+
+NASIL ÇALIŞIR
+Android, ikinci bir uygulama grubunu ayrı bir iş profilinde tutabilir; şirketlerin iş uygulamalarını ayırmak için kullandığı özellik budur. Private Space bu profili sizin için yaklaşık otuz saniyede kurar ve size net kontrolleri olan sade bir uygulama gizleyici ve klonlayıcı sunar. Root yok, emülatör yok: kasma yok, pil tüketimi yok. İçerideki kopyalar Android'in küçük çanta rozetini taşır, böylece hangisini kullandığınızı her zaman bilirsiniz.
+
+TASARIMI GEREĞİ GİZLİ
+• İnternet izni yok: hiçbir veriyi hiçbir yere gönderemez.
+• Hesap yok, reklam yok, takip yok, analiz yok.
+• PIN'iniz telefonda yalnızca korumalı bir hash olarak saklanır.
+• İstediğiniz zaman silin, Android onu içindekilerle birlikte kaldırır. Kişisel tarafınıza hiç dokunulmaz.
+
+ÖZELLİKLER
+• İki hesap için uygulama klonlama ve çift uygulama.
+• Tek tek uygulama gizleme ya da tüm gizli alanı yok etme.
+• İki taraf arasında fotoğraf, dosya ve bağlantı paylaşımı, istediğinizde.
+• PIN, parmak izi veya yüzle uygulama kilidi ve Hızlı Ayarlar kutucuğu.
+
+İNSANLAR NE İÇİN KULLANIYOR
+• İş için ikinci numara: iş kopyasını altıda gizleyin, dokuzda gösterin.
+• Telefondaki başka kimsenin açamayacağı yeni bir oyun hesabı.
+• Ortak aile telefonunda ya da tablette bırakmak istemedikleriniz.
+
+SORULAR
+• Telefonumu yavaşlatır mı? Hayır. Kopyalar emülatörde değil, Android'in iş profilinde doğrudan çalışır.
+• Kopyalardan bildirim alır mıyım? Evet, görünür oldukları sürece. Gizli olanlar sessiz kalır.
+• Kaldırırsam verilerime ne olur? Önce Ayarlar'dan alanı silin; Android her kopyayı ve dosyalarını kaldırır.
+
+BİLMENİZDE FAYDA VAR
+• Android 9 veya üstü gerekir. Bazı telefonlarda (bazı Android Go modelleri) iş profili yoktur; Google Play bu uygulamayı yalnızca destekleyen telefonlarda gösterir.
+• Android telefon başına bir iş profiline izin verir. Telefonunuzda işinizden veya okulunuzdan bir tane varsa önce onu kaldırın.
+• Güvenli klasör gibi ayrıdır: içerideki kopyaların kendi depolaması, kişilere erişimi ve ayarları vardır.
+• Uygulamanın arayüzü İngilizcedir.
+• Klonladığınız hiçbir uygulamayla bağlantılı değildir.
+
+Telefonunda kendine ait küçük bir oda isteyenler için: burada ikinci hesap, orada özel oyun, kimsenin görmesi gerekmeyen şeyler. Gizli alanınızı oluşturun, ilk kopyanızı ekleyin ve neyin görünür kalacağına siz karar verin.

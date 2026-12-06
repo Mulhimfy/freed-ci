@@ -1,0 +1,54 @@
+A maioria dos celulares te dá uma cópia de cada coisa. O Private Space te dá um segundo celular, escondido dentro do seu.
+
+É um app duplo e um app para ocultar apps ao mesmo tempo: clonar apps para usar duas contas lado a lado e depois esconder aplicativos da tela inicial com um toque. Ele funciona sobre o perfil de trabalho do próprio Android, então cada app roda na velocidade normal, e o app em si não tem acesso à internet.
+
+APP DUPLO PARA DUAS CONTAS
+Adicione qualquer app instalado e ele ganha uma cópia nova e separada. Entre com uma segunda conta e mantenha as duas abertas ao mesmo tempo.
+• Aplicativo duplo para conversas: um segundo número no seu mensageiro, uma conta de trabalho e uma pessoal.
+• Espaço duplo para jogos: uma segunda conta de jogo com o próprio progresso.
+• Várias contas para redes sociais, compras, banco ou e-mail, cada cópia com os próprios dados.
+• Clone apps que já estão no celular, ou abra a Play Store lá dentro e instale o que deve ficar só ali.
+
+OCULTAR APPS COM UM TOQUE
+Ligue o Hide space e tudo lá dentro some. Os apps ocultos saem da tela inicial e da gaveta de apps, param de rodar e não mandam notificações, até você mostrar de novo.
+• Oculte um app, ou todos de uma vez.
+• Abra um app oculto por aqui quando precisar; ele se esconde de novo quando você volta.
+• Um toque nas Configurações rápidas esconde tudo, de qualquer tela.
+• Os apps ocultos guardam todos os dados enquanto estão fora de vista.
+
+UM ESPAÇO SECRETO QUE SÓ VOCÊ ABRE
+Bloqueie o app com um PIN e desbloqueie com a digital ou o rosto, na hora ou alguns minutos depois de sair. Sem o seu PIN, ninguém vê nem traz de volta o que você escondeu.
+
+COMO FUNCIONA
+O Android consegue manter um segundo conjunto de apps num perfil de trabalho separado, o mesmo recurso que as empresas usam para separar os apps do trabalho. O Private Space cria esse perfil para você em uns trinta segundos e te dá controles simples. Nada de root nem emulador: sem travar, sem gastar bateria. As cópias levam o pequeno ícone de maleta do Android, então você sempre sabe qual está usando.
+
+PRIVADO DESDE O INÍCIO
+• Sem permissão de internet: o app não consegue enviar nada para lugar nenhum.
+• Sem conta, sem anúncios, sem rastreamento, sem análises.
+• Seu PIN fica guardado só como um hash protegido no celular.
+• Apague quando quiser e o Android remove tudo o que está dentro. O seu lado pessoal nunca é tocado.
+
+RECURSOS
+• Clonar apps e app duplo para duas contas.
+• Esconder aplicativos um por um, ou o espaço inteiro de uma vez.
+• Compartilhe fotos, arquivos e links entre os dois lados, quando quiser.
+• Bloqueio com PIN, digital ou rosto, e um botão nas Configurações rápidas.
+
+PARA QUE AS PESSOAS USAM
+• Um segundo número para o trabalho: esconda essa cópia às seis e mostre às nove.
+• Uma conta de jogo que mais ninguém no celular consegue abrir.
+• Apps que você prefere não deixar num celular ou tablet da família.
+
+PERGUNTAS
+• Deixa o celular lento? Não. As cópias rodam de forma nativa no perfil de trabalho do Android, não num emulador.
+• Recebo notificações das cópias? Sim, enquanto estão visíveis. As ocultas ficam em silêncio.
+• E meus dados se eu desinstalar? Apague o espaço nas Configurações antes; aí o Android remove cada cópia e os arquivos dela.
+
+BOM SABER
+• Precisa do Android 9 ou mais recente. Alguns celulares (certos modelos Android Go) não têm perfis de trabalho; o Google Play mostra o app só nos celulares compatíveis.
+• O Android permite um perfil de trabalho por celular. Se o seu já tem um da empresa ou da escola, remova antes.
+• Como uma pasta segura, é separado: as cópias têm armazenamento, acesso aos contatos e configurações próprios.
+• O app está em inglês.
+• Não é afiliado a nenhum app que você clonar.
+
+Para quem quer que o celular tenha um cantinho só seu: uma segunda conta aqui, um jogo privado ali. Crie seu espaço privado, adicione o primeiro app e decida o que fica à vista.

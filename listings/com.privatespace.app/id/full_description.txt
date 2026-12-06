@@ -1,0 +1,54 @@
+Kebanyakan HP hanya memberi satu dari segalanya. Private Space memberi HP kedua, tersembunyi di dalam HP kamu.
+
+Ini aplikasi ganda sekaligus alat untuk sembunyikan aplikasi: kloning aplikasi untuk memakai dua akun berdampingan, lalu sembunyikan aplikasi dari layar utama dengan satu ketukan. Ini berjalan di atas profil kerja bawaan Android, jadi setiap salinan tetap cepat, dan Private Space sendiri tidak punya akses internet.
+
+APLIKASI GANDA UNTUK DUA AKUN
+Tambahkan app apa pun dan kamu dapat salinan baru terpisah. Masuk dengan akun kedua dan buka keduanya bersamaan.
+• Akun ganda untuk chat: nomor kedua, akun kerja dan akun pribadi.
+• Ruang ganda untuk game: akun game kedua dengan progres sendiri.
+• Beberapa akun untuk sosmed, belanja, bank, atau email, tiap salinan dengan datanya sendiri.
+• Kloning app yang sudah ada di HP, atau buka Play Store di dalamnya dan pasang yang hanya perlu ada di sana.
+
+SEMBUNYIKAN APLIKASI DENGAN SATU KETUKAN
+Nyalakan Hide space dan semua yang ada di dalamnya hilang. Aplikasi tersembunyi keluar dari layar utama dan laci aplikasi, berhenti berjalan, dan tidak mengirim notifikasi, sampai kamu tampilkan lagi.
+• Sembunyikan satu aplikasi, atau semuanya sekaligus.
+• Buka aplikasi tersembunyi dari sini saat perlu; ia tersembunyi lagi saat kembali.
+• Satu ketukan di Setelan Cepat menyembunyikan semuanya.
+• Datanya tetap utuh selama tidak terlihat.
+
+RUANG PRIBADI RAHASIA YANG HANYA KAMU BISA BUKA
+Kunci dengan PIN, lalu buka dengan sidik jari atau wajah, langsung atau beberapa menit setelah keluar. Tanpa PIN kamu, tidak ada yang bisa melihat atau memunculkan lagi yang kamu sembunyikan.
+
+CARA KERJANYA
+Android bisa menyimpan satu set app kedua di profil kerja terpisah, fitur yang dipakai perusahaan untuk memisahkan app kerja. Private Space membuat profil itu untukmu dalam sekitar tiga puluh detik dan memberi penyembunyi aplikasi sederhana dengan kontrol jelas. Tanpa root dan tanpa emulator: tidak lag, tidak boros baterai. Salinan memakai lencana koper kecil Android, jadi kamu selalu tahu mana yang dipakai.
+
+PRIVAT SEJAK AWAL
+• Tanpa izin internet: aplikasi ini tidak bisa mengirim apa pun ke mana pun.
+• Tanpa akun, tanpa iklan, tanpa pelacakan, tanpa analitik.
+• PIN kamu hanya disimpan sebagai hash terlindungi di HP.
+• Hapus kapan saja dan Android menghapusnya bersama semua isinya. Sisi pribadimu tidak pernah disentuh.
+
+FITUR
+• Kloning aplikasi dan aplikasi ganda untuk dua akun.
+• Sembunyikan aplikasi satu per satu, atau hilangkan seluruh ruang sekaligus.
+• Bagikan foto, file, dan tautan antara kedua sisi, kapan pun kamu mau.
+• Kunci dengan PIN, sidik jari, atau wajah, plus tombol di Setelan Cepat.
+
+DIPAKAI UNTUK APA
+• Nomor kedua untuk kerja: sembunyikan salinannya jam enam, tampilkan lagi jam sembilan.
+• Akun game baru, tak bisa dibuka orang lain di HP itu.
+• Aplikasi yang tidak ingin kamu biarkan di HP atau tablet keluarga.
+
+PERTANYAAN
+• Apakah HP jadi lambat? Tidak. Salinan berjalan langsung di profil kerja Android, bukan di dalam emulator.
+• Apakah salinan bisa kirim notifikasi? Bisa, selama terlihat. Yang tersembunyi tetap diam.
+• Bagaimana data saya kalau app dihapus? Hapus dulu ruangnya di Setelan; Android lalu menghapus setiap salinan dan filenya.
+
+PERLU DIKETAHUI
+• Butuh Android 9 atau lebih baru. Beberapa HP (sebagian model Android Go) tidak punya profil kerja; Google Play hanya menampilkan aplikasi ini di HP yang mendukung.
+• Android hanya mengizinkan satu profil kerja per HP. Jika HP kamu sudah punya satu dari kantor atau sekolah, hapus dulu.
+• Seperti folder aman, ruang ini terpisah: salinan di dalamnya punya penyimpanan, akses kontak, dan setelan sendiri.
+• Aplikasinya berbahasa Inggris.
+• Tidak berafiliasi dengan app mana pun yang kamu kloning.
+
+Untuk kamu yang ingin HP punya ruang kecil sendiri: akun kedua di sini, game pribadi di sana. Buat ruang pribadi kamu dan tentukan apa yang tetap terlihat.
