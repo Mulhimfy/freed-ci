@@ -1,0 +1,85 @@
+name: Play bundle release
+
+# Releases an .aab that another public workflow-only repo already built and signed (its artifact) to a
+# track of any app of the developer account (tool/bundle.mjs). Nothing is built or signed here and no
+# key is involved: the bundle only passes through. Keyless sign-in like play.yml.
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Android package name
+        required: true
+      action:
+        description: 'check = show the track, change nothing · upload = release the bundle (full rollout) and commit'
+        type: choice
+        options: [check, upload]
+        default: check
+      track:
+        description: Release track
+        type: choice
+        options: [internal, alpha, beta, production]
+        default: internal
+      repo:
+        description: Public repo whose workflow run built the bundle (owner/name)
+        default: ''
+      run_id:
+        description: That workflow run's id
+        default: ''
+      artifact:
+        description: Artifact name in that run
+        default: ''
+      file:
+        description: The .aab file inside the artifact
+        default: ''
+      notes:
+        description: en-US release notes (at most 500 characters)
+        default: ''
+
+permissions:
+  contents: read
+  actions: read
+  id-token: write
+
+concurrency: play-bundle-${{ inputs.package }}
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Bundle from ${{ inputs.repo }} run ${{ inputs.run_id }}
+        if: inputs.action == 'upload'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SRC_REPO: ${{ inputs.repo }}
+          RUN_ID: ${{ inputs.run_id }}
+          ARTIFACT: ${{ inputs.artifact }}
+          FILE: ${{ inputs.file }}
+        run: |
+          gh run download "$RUN_ID" -R "$SRC_REPO" -n "$ARTIFACT" -D "$RUNNER_TEMP/bundle"
+          aab="$RUNNER_TEMP/bundle/$FILE"
+          case "$aab" in *.aab) ;; *) echo "::error::not an .aab"; exit 1 ;; esac
+          test -f "$aab"
+          ls -l "$aab"; sha256sum "$aab"
+          echo "AAB=$aab" >> "$GITHUB_ENV"
+      - uses: google-github-actions/auth@v2
+        id: gcp
+        with:
+          workload_identity_provider: projects/897971838089/locations/global/workloadIdentityPools/github/providers/freed
+          service_account: play-api@project-c649043d-4bc1-42f8-9b8.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Release (${{ inputs.action }})
+        run: node tool/bundle.mjs
+        env:
+          PLAY_TOKEN: ${{ steps.gcp.outputs.access_token }}
+          PACKAGE: ${{ inputs.package }}
+          ACTION: ${{ inputs.action }}
+          TRACK: ${{ inputs.track }}
+          NOTES: ${{ inputs.notes }}

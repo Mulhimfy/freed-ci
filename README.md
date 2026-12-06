@@ -27,3 +27,16 @@ gh workflow run device-test.yml -R Mulhimfy/freed-ci -f ref=main
 bash tool/fetch.sh <run-id>        # decrypts into /root/.cache/freed-ci-<run-id>/ (key in ~/.config/freed-ci)
 ```
 
+
+## Release a bundle another runner built (any app)
+
+`bundle.yml` takes an `.aab` from a workflow artifact of a public workflow-only repo (already built and
+signed there) and releases it to a track of any app of the account with en-US notes, full rollout,
+validate + commit (`tool/bundle.mjs`; `check` only prints the track). No key is involved here.
+
+```sh
+gh workflow run bundle.yml -R Mulhimfy/freed-ci -f package=com.mulhimfy.cliffbound -f track=production   # check
+gh workflow run bundle.yml -R Mulhimfy/freed-ci -f package=com.mulhimfy.cliffbound -f track=production \
+  -f action=upload -f repo=Mulhimfy/cliffbound-app -f run_id=<android run> -f artifact=cliffbound-android \
+  -f file=Cliffbound.aab -f notes="Stability fixes."
+```
