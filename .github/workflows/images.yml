@@ -44,7 +44,9 @@ jobs:
             *) echo "art_url must be a Mulhimfy release asset (.tar)"; exit 1 ;;
           esac
           mkdir -p "$RUNNER_TEMP/art"
-          curl -fsSL "$ART_URL" | tar xf - -C "$RUNNER_TEMP/art" --wildcards '*.jpg' '*.png'
+          curl -fsSL "$ART_URL" -o "$RUNNER_TEMP/art.tar"
+          tar xf "$RUNNER_TEMP/art.tar" -C "$RUNNER_TEMP/art" --no-same-owner
+          find "$RUNNER_TEMP/art" -type f ! -name '*.jpg' ! -name '*.png' -delete
           find "$RUNNER_TEMP/art" -type f | wc -l
       - uses: google-github-actions/auth@v2
         id: gcp
