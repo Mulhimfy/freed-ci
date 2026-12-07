@@ -1,0 +1,40 @@
+Apagado raramente some de vez. Recuperar vídeos apagados, reparar vídeo corrompido e uma contagem regressiva da lixeira em um só app grátis: recupere vídeos apagados do celular, repare arquivos de vídeo corrompidos que não reproduzem e receba um aviso antes que o celular apague um clipe de vez.
+
+<b>RECUPERAR VÍDEOS APAGADOS</b>
+Uma busca procura em cada lugar onde um vídeo excluído ainda pode estar:
+• A lixeira do celular e as lixeiras da galeria que os fabricantes adicionam, cada vídeo com os dias que ainda restam
+• Pastas ocultas e cópias guardadas por apps: status em vídeo que você assistiu, mídia de apps de mensagens, cache de apps
+• Gravações não concluídas que a câmera nunca salvou, depois que a bateria acabou ou o app da câmera fechou
+• Pedaços de achados e perdidos deixados por erros de armazenamento
+• A busca profunda lê arquivos sem nome ou com o nome errado
+
+Toque em um resultado para reproduzir, percorrer os quadros, salvar um quadro, compartilhar ou restaurar os vídeos que você quer de volta. Para recuperar vídeos excluídos da lixeira do celular, um toque os devolve ao lugar original na sua galeria. Todo o resto é salvo na pasta Movies e aparece na sua galeria.
+
+<b>REPARAR VÍDEOS QUE NÃO REPRODUZEM</b>
+Uma gravação interrompida por bateria descarregada, travamento ou celular cheio. Um download que parou no meio. Uma cópia que parou pela metade. A imagem quase sempre continua dentro do arquivo: o que falta é o índice que diz aos players como lê-la. O app o reconstrói, para você reparar arquivos de vídeo em vez de perdê-los.
+• Reparar MP4 corrompido quando falta o final: cada parte inteira é mantida e o arquivo é fechado corretamente
+• Reparar vídeo corrompido quando falta o índice: o app aprende as configurações da sua câmera com um vídeo íntegro feito pelo mesmo celular, encontra cada quadro e som no arquivo danificado e reconstrói o vídeo
+• Confere se o vídeo reparado reproduz antes de você salvar
+• Funciona com MP4, MOV e 3GP de celulares, câmeras de ação, dashcams e drones, H.264 e H.265
+• Seu arquivo original nunca é alterado
+
+<b>CONTAGEM REGRESSIVA E ALERTAS DA LIXEIRA</b>
+O celular esvazia a lixeira depois de uns 30 dias. O app mostra tudo o que está esperando lá com uma contagem regressiva ao vivo e devolve com um toque. Ative os alertas e receba uma notificação com a própria imagem do clipe alguns dias antes de ele ser apagado, e quando uma gravação foi interrompida. No máximo um alerta por dia, e cada tipo pode ser desativado.
+
+<b>RECUPERAR VÍDEOS DO CARTÃO SD</b>
+Filmou com câmera, dashcam, drone ou câmera de ação? Conecte o cartão de memória ao celular com um leitor de cartão USB. A busca rápida encontra vídeos apagados; a busca completa lê cada setor e encontra vídeos mesmo depois que o cartão foi formatado. O cartão é só lido, nunca gravado. Funciona com cartões SD e pen drives (FAT32 e exFAT).
+
+<b>PRIVADO POR NATUREZA</b>
+• Tudo acontece no seu celular: o app não tem acesso à internet, nem conta, nem anúncios
+• Nada é enviado, nada é coletado
+• O que você recupera ou repara continua seu, na sua própria galeria
+
+<b>O QUE VOCÊ PRECISA SABER</b>
+• A recuperação de vídeos excluídos depende do que o celular ainda guarda. Um vídeo apagado há muito tempo e sobrescrito não pode voltar, e nenhum app pode prometer isso.
+• Para procurar no celular inteiro, o app pede acesso a todos os arquivos. Ele serve só para buscar e salvar o que você recupera.
+• Vídeos dentro das pastas próprias de outros apps: no Android 11 e 12 você permite uma pasta; nas versões mais novas do Android, o assistente gratuito Shizuku dá o acesso.
+• Reparar um arquivo sem índice exige um clipe íntegro filmado com o mesmo celular e a mesma câmera.
+
+O Video Recovery é grátis. Se ele trouxe algo de volta para você, uma avaliação ajuda outras pessoas a encontrá-lo.
+
+Disponível em português, English, Español, Français, Deutsch, Italiano, Русский, Polski, Türkçe, العربية, Bahasa Indonesia, Tiếng Việt, 日本語 e 한국어.

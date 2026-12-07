@@ -1,0 +1,40 @@
+Eliminato non vuol dire perso. Recupero video cancellati, riparazione video e conto alla rovescia del cestino in un'unica app gratuita: recupera i video che hai eliminato, ripara i file video danneggiati che non si aprono e ricevi un avviso prima che il telefono cancelli una clip per sempre.
+
+<b>RECUPERARE VIDEO CANCELLATI</b>
+Una scansione cerca ovunque una clip cancellata possa ancora nascondersi:
+• Il cestino del telefono e i cestini della galleria aggiunti dai produttori, ogni video con i giorni rimasti
+• Cartelle nascoste e copie conservate dalle app: stati video visti, media delle app di messaggistica, cache delle app
+• Registrazioni incompiute che la fotocamera non ha mai salvato: batteria scarica o app fotocamera chiusa
+• Frammenti ritrovati dopo errori della memoria
+• La scansione profonda legge i file senza nome o con il nome sbagliato
+
+Tocca un risultato per riprodurlo, scorrerne i fotogrammi, salvare un fermo immagine, condividerlo o ripristinarlo. Recupera i video cancellati dal cestino del telefono e rimettili al loro posto nella galleria con un tocco. Tutto il resto viene salvato nella cartella Movies e compare nella tua galleria.
+
+<b>RIPARARE VIDEO CHE NON SI APRONO</b>
+Una registrazione interrotta da batteria scarica, crash o memoria piena. Un download interrotto. Una copia fermata a metà. Di solito l'immagine è ancora nel file: manca l'indice che dice ai lettori come leggerla. L'app lo ricostruisce, così puoi riparare i file video invece di perderli.
+• Riparazione MP4 corrotti quando manca la fine: ogni parte integra resta e il file viene chiuso come si deve
+• Riparazione video danneggiati quando manca l'indice: l'app impara le impostazioni della tua fotocamera da un video integro fatto con lo stesso telefono, trova ogni fotogramma e suono nel file rovinato e ricostruisce il video
+• Controlla che il file riparato si riproduca davvero prima che tu lo salvi
+• Funziona con MP4, MOV e 3GP da telefoni, action cam, dashcam e droni, H.264 e H.265
+• Il tuo file originale non viene mai modificato
+
+<b>CONTO ALLA ROVESCIA E AVVISI DEL CESTINO</b>
+Il telefono svuota il cestino dopo circa 30 giorni. L'app mostra tutto ciò che vi attende con un conto alla rovescia in tempo reale e lo ripristina con un tocco. Attiva gli avvisi e ricevi una notifica con l'immagine della clip qualche giorno prima che venga cancellata, e quando una registrazione si è interrotta. Al massimo un avviso al giorno; ogni tipo si può disattivare.
+
+<b>RECUPERO VIDEO DA SCHEDA SD</b>
+Girato con fotocamera, dashcam, drone o action cam? Collega la scheda di memoria al telefono con un lettore USB. La scansione rapida trova i video eliminati; la scansione completa legge ogni settore e trova video anche dopo la formattazione della scheda. La scheda viene solo letta, mai scritta. Funziona con schede SD e chiavette USB (FAT32 ed exFAT).
+
+<b>PRIVACY FIN DALLA PROGETTAZIONE</b>
+• Tutto avviene sul tuo telefono: l'app non ha accesso a Internet, né account né pubblicità
+• Niente viene caricato, niente viene raccolto
+• Ciò che recuperi o ripari resta tuo, nella tua galleria
+
+<b>COSA SAPERE</b>
+• Il recupero dipende da ciò che il telefono conserva ancora. Un video cancellato definitivamente tanto tempo fa e sovrascritto non può tornare, e nessuna app può prometterlo.
+• Per cercare in tutto il telefono, l'app chiede l'accesso a tutti i file. Serve solo a cercare e a salvare ciò che recuperi.
+• Video nelle cartelle di altre app: su Android 11 e 12 consenti l'accesso a una cartella; sulle versioni più recenti l'app gratuita Shizuku dà l'accesso.
+• Riparare un file senza indice richiede una clip integra girata con lo stesso telefono e la stessa fotocamera.
+
+Video Recovery è gratuita. Se ti ha restituito qualcosa, una valutazione aiuta altri a trovarla.
+
+App completamente in italiano, disponibile anche in English, Español, Português, Français, Deutsch, Русский, Polski, Türkçe, العربية, Bahasa Indonesia, Tiếng Việt, 日本語 e 한국어.

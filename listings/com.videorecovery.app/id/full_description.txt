@@ -1,0 +1,40 @@
+Yang terhapus jarang benar-benar hilang. Pemulihan video terhapus, perbaikan video, serta hitung mundur tempat sampah dalam satu aplikasi gratis: kembalikan video terhapus, perbaiki file video rusak yang tidak bisa diputar, dan dapatkan peringatan sebelum ponsel menghapus video selamanya.
+
+<b>KEMBALIKAN VIDEO TERHAPUS</b>
+Satu kali pindai untuk mengembalikan video terhapus dari setiap tempat ia masih bisa tersembunyi:
+• Tempat sampah ponsel serta sampah galeri bawaan produsen, tiap video dengan sisa harinya
+• Folder tersembunyi dan salinan simpanan aplikasi: status video yang sudah Anda tonton, media aplikasi pesan, cache aplikasi
+• Rekaman belum selesai, tak sempat disimpan kamera, setelah baterai habis atau aplikasi kamera tertutup
+• Potongan sisa setelah kesalahan penyimpanan
+• Pindai mendalam membaca file tanpa nama atau bernama salah
+
+Ketuk temuan untuk memutar, menelusuri bingkai, menyimpan satu bingkai sebagai gambar, membagikan, atau memulihkan file pilihan Anda. Video dari sampah ponsel kembali ke tempat semula di galeri dengan satu ketukan. Selebihnya disimpan ke folder Movies dan muncul di galeri Anda.
+
+<b>PERBAIKI VIDEO RUSAK YANG TIDAK BISA DIPUTAR</b>
+Rekaman terhenti karena baterai habis, crash, atau memori penuh. Unduhan terputus. Salinan berhenti di tengah jalan. Gambarnya biasanya masih ada di dalam file: yang hilang adalah indeks, petunjuk bagi pemutar cara membacanya. Aplikasi membangunnya ulang, jadi Anda bisa memperbaiki file video, bukan kehilangannya.
+• Perbaikan MP4 rusak saat bagian akhirnya hilang: setiap bagian utuh disimpan dan file ditutup dengan benar
+• Perbaiki video rusak saat indeksnya hilang: aplikasi mempelajari pengaturan kamera Anda dari video sehat rekaman ponsel yang sama, menemukan setiap bingkai dan suara di file rusak, lalu membangun ulang videonya
+• Memastikan file hasil perbaikan benar-benar bisa diputar sebelum disimpan
+• Mendukung MP4, MOV, 3GP dari ponsel, action cam, dashcam, drone (H.264, H.265)
+• File asli Anda tidak pernah diubah
+
+<b>HITUNG MUNDUR DAN PERINGATAN TEMPAT SAMPAH</b>
+Ponsel Anda mengosongkan tempat sampah setelah sekitar 30 hari. Aplikasi menampilkan semua yang menunggu di sana dengan hitung mundur langsung dan mengembalikannya dengan satu ketukan. Aktifkan peringatan, dan Anda mendapat notifikasi dengan gambar video itu sendiri beberapa hari sebelum terhapus, juga saat rekaman terpotong. Maksimal satu peringatan sehari; tiap jenis bisa dimatikan.
+
+<b>PEMULIHAN VIDEO DARI KARTU SD</b>
+Merekam dengan kamera, dashcam, drone, atau action cam? Colokkan kartu memori ke ponsel dengan card reader USB. Pindai cepat menemukan video terhapus; pindai penuh membaca setiap sektor dan menemukan video bahkan setelah kartu diformat. Kartu hanya dibaca, tidak pernah ditulisi. Mendukung kartu SD dan flashdisk USB (FAT32, exFAT).
+
+<b>PRIVASI SEJAK AWAL</b>
+• Semua terjadi di ponsel Anda: aplikasi tidak punya akses internet, tanpa akun, tanpa iklan
+• Tidak ada yang diunggah, tidak ada yang dikumpulkan
+• Hasil pemulihan dan perbaikan tetap milik Anda, di galeri Anda sendiri
+
+<b>YANG PERLU ANDA KETAHUI</b>
+• Video terhapus bisa kembali hanya jika ponsel masih menyimpannya. Yang lama terhapus permanen dan sudah tertimpa data baru tidak bisa kembali, dan tak ada aplikasi yang bisa menjanjikannya.
+• Untuk mencari di seluruh ponsel, aplikasi meminta akses ke semua file. Akses ini hanya dipakai untuk mencari dan menyimpan hasil pemulihan.
+• Video di folder milik aplikasi lain: di Android 11 dan 12 Anda mengizinkan satu folder; di Android yang lebih baru, aplikasi bantu Shizuku yang gratis memberi akses.
+• Memperbaiki file tanpa indeks membutuhkan video sehat rekaman ponsel dan kamera yang sama.
+
+Video Recovery gratis. Jika aplikasi ini mengembalikan sesuatu untuk Anda, beri nilai agar orang lain bisa menemukannya.
+
+Tersedia dalam Bahasa Indonesia, juga English, Español, Português, Français, Deutsch, Italiano, Русский, Polski, Türkçe, العربية, Tiếng Việt, 日本語, dan 한국어.

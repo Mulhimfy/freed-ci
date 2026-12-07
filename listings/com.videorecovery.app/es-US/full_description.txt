@@ -1,0 +1,40 @@
+Lo borrado rara vez se pierde. Recuperar videos borrados, reparar videos dañados y una cuenta regresiva de la papelera en una sola app gratis: recupera videos borrados del móvil, repara videos corruptos que no se reproducen y recibe un aviso antes de que tu teléfono borre un clip para siempre.
+
+<b>RECUPERAR VIDEOS BORRADOS</b>
+Una búsqueda revisa cada lugar donde un video eliminado aún puede esconderse:
+• La papelera del teléfono y la papelera de reciclaje de la galería que añaden los fabricantes, cada video con los días que le quedan
+• Carpetas ocultas y copias que guardan las apps: estados en video que viste, archivos de apps de mensajería, caché de apps
+• Grabaciones sin terminar que la cámara no guardó porque se agotó la batería o se cerró la app
+• Fragmentos perdidos que quedaron tras errores de almacenamiento
+• La búsqueda profunda lee archivos sin nombre o con el nombre equivocado
+
+Toca un hallazgo para verlo, recorrer sus fotogramas, guardar un fotograma, compartirlo o restaurarlo. Para recuperar videos eliminados de la papelera del celular, un toque los devuelve a su lugar en tu galería. Todo lo demás se guarda en la carpeta Movies y aparece en tu galería.
+
+<b>REPARAR VIDEOS QUE NO SE REPRODUCEN</b>
+Una grabación cortada por batería agotada, un fallo o el teléfono lleno. Una descarga interrumpida. Una copia que se detuvo a la mitad. La imagen casi siempre sigue dentro del archivo: lo que falta es el índice que dice a los reproductores cómo leerlo. La app lo reconstruye, para que puedas reparar videos dañados en lugar de perderlos.
+• Reparar video MP4 corrupto cuando falta el final: se conserva cada parte completa y el archivo se cierra correctamente
+• Reparar video dañado cuando falta el índice: la app aprende la configuración de tu cámara de un video sano hecho con el mismo teléfono, encuentra cada fotograma y sonido del archivo dañado y reconstruye el video
+• Comprueba que el video reparado se reproduce antes de guardarlo
+• Funciona con MP4, MOV y 3GP de teléfonos, cámaras deportivas, dashcams y drones, H.264 y H.265
+• Tu archivo original nunca se modifica
+
+<b>CUENTA REGRESIVA Y AVISOS DE LA PAPELERA</b>
+Tu teléfono vacía la papelera después de unos 30 días. La app muestra todo lo que espera ahí con una cuenta regresiva en vivo y lo devuelve con un toque. Activa los avisos y recibirás una notificación con la propia imagen del clip unos días antes de que se borre, y cuando una grabación quedó cortada. Como máximo un aviso al día, y cada tipo se puede desactivar.
+
+<b>RECUPERAR VIDEOS DE TARJETA SD</b>
+¿Grabaste con una cámara, dashcam, dron o cámara deportiva? Conecta la tarjeta de memoria a tu teléfono con un lector de tarjetas USB. La búsqueda rápida encuentra videos borrados; la búsqueda completa lee cada sector y encuentra videos incluso después de formatear la tarjeta. La tarjeta solo se lee, nunca se modifica. Funciona con tarjetas SD y memorias USB (FAT32 y exFAT).
+
+<b>PRIVADA POR DISEÑO</b>
+• Todo ocurre en tu teléfono: la app no tiene acceso a internet, ni cuenta, ni anuncios
+• No se sube nada, no se recopila nada
+• Lo que recuperas o reparas sigue siendo tuyo, en tu propia galería
+
+<b>LO QUE DEBES SABER</b>
+• La recuperación depende de lo que tu teléfono todavía conserva. Un video que se borró hace mucho y fue sobrescrito no puede volver, y ninguna app puede prometerlo.
+• Para buscar en todo el teléfono, la app pide acceso a todos los archivos. Solo se usa para buscar y para guardar lo que recuperas.
+• Videos dentro de las carpetas propias de otras apps: en Android 11 y 12 permites una carpeta; en Android más reciente, el asistente gratuito Shizuku da acceso.
+• Reparar un archivo sin índice requiere un clip sano grabado con el mismo teléfono y la misma cámara.
+
+Video Recovery es gratis. Si te devolvió algo, califícala: así otros la encuentran.
+
+Disponible en español, English, Português, Français, Deutsch, Italiano, Русский, Polski, Türkçe, العربية, Bahasa Indonesia, Tiếng Việt, 日本語 y 한국어.

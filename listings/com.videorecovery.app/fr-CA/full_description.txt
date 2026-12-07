@@ -1,0 +1,40 @@
+Supprimé ne veut pas dire perdu. Récupération de vidéo supprimée, réparation vidéo et compte à rebours de la corbeille dans une appli gratuite : récupérez vos vidéos supprimées, réparez les fichiers vidéo corrompus illisibles, et soyez prévenu avant que votre téléphone efface un clip pour de bon.
+
+<b>RÉCUPÉRER VIDÉO SUPPRIMÉE</b>
+Une analyse fouille chaque endroit où un clip supprimé peut encore se cacher :
+• La corbeille du téléphone et celles des galeries des fabricants, avec les jours restants de chaque vidéo
+• Dossiers cachés et copies gardées par les applis : statuts vidéo regardés, médias des messageries, caches d'applis
+• Enregistrements inachevés que l'appareil photo n'a jamais sauvegardés : batterie à plat ou appli photo fermée
+• Fragments retrouvés après des erreurs de stockage
+• L'analyse approfondie lit les fichiers sans nom ou mal nommés
+
+Touchez une trouvaille pour la lire, parcourir ses images, enregistrer une image fixe, la partager ou la restaurer. Restaurez une vidéo supprimée de la corbeille du téléphone à sa place dans votre galerie, en une touche. Tout le reste est enregistré dans le dossier Movies et apparaît dans votre galerie.
+
+<b>RÉPARER VIDÉO ILLISIBLE</b>
+Un enregistrement coupé par une batterie vide, un plantage ou un téléphone plein. Un téléchargement interrompu. Une copie arrêtée à mi-chemin. L'image est en général encore dans le fichier ; il manque l'index qui dit aux lecteurs comment la lire. L'appli le reconstruit : réparez vos fichiers vidéo au lieu de les perdre.
+• Réparation MP4 corrompu quand la fin manque : chaque partie intacte est gardée, le fichier refermé proprement
+• Réparation de vidéo endommagée sans index : l'appli apprend les réglages de votre caméra sur une vidéo intacte du même téléphone, retrouve chaque image et chaque son du fichier abîmé et le reconstruit
+• Vérifie que le fichier réparé se lit vraiment avant l'enregistrement
+• Fonctionne avec MP4, MOV et 3GP de téléphones, caméras d'action, dashcams et drones, H.264 et H.265
+• Votre fichier d'origine n'est jamais modifié
+
+<b>COMPTE À REBOURS DE LA CORBEILLE ET ALERTES</b>
+Votre téléphone vide sa corbeille après environ 30 jours. L'appli montre tout ce qui y attend avec un compte à rebours en direct et le restaure en une touche. Avec les alertes, une notification montre l'image du clip quelques jours avant son effacement, et quand un enregistrement a été coupé. Une alerte par jour au plus, chaque type est désactivable.
+
+<b>RÉCUPÉRATION VIDÉO SUR CARTE SD</b>
+Filmé avec un appareil photo, une dashcam, un drone ou une caméra d'action ? Branchez sa carte mémoire au téléphone avec un lecteur USB. L'analyse rapide trouve les vidéos supprimées ; l'analyse complète lit chaque secteur et en trouve même après un formatage de la carte. La carte est seulement lue, jamais modifiée. Fonctionne avec cartes SD et clés USB (FAT32 et exFAT).
+
+<b>PRIVÉE DÈS LA CONCEPTION</b>
+• Tout se passe sur votre téléphone : pas d'accès à Internet, pas de compte, pas de pub
+• Rien n'est envoyé, rien n'est collecté
+• Ce que vous récupérez ou réparez reste à vous, dans votre galerie
+
+<b>À SAVOIR</b>
+• La récupération dépend de ce que votre téléphone garde encore. Une vidéo supprimée définitivement il y a longtemps puis écrasée ne peut pas revenir, et aucune appli ne peut le promettre.
+• Pour fouiller tout le téléphone, l'appli demande l'accès à tous les fichiers, utilisé uniquement pour chercher et enregistrer ce que vous récupérez.
+• Vidéos dans les dossiers d'autres applis : sur Android 11 et 12, vous autorisez un dossier ; au-delà, l'assistant gratuit Shizuku donne l'accès.
+• Réparer un fichier sans index demande un clip intact filmé avec le même téléphone et la même caméra.
+
+Video Recovery est gratuite. Si elle vous a rendu quelque chose, une note aide d'autres à la trouver.
+
+Appli en français, aussi disponible en English, Español, Português, Deutsch, Italiano, Русский, Polski, Türkçe, العربية, Bahasa Indonesia, Tiếng Việt, 日本語 et 한국어.

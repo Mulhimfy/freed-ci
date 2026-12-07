@@ -1,0 +1,40 @@
+Đã xóa hiếm khi là mất hẳn. Khôi phục video đã xóa, sửa video bị lỗi và đếm ngược thùng rác trong một ứng dụng miễn phí: lấy lại video bạn đã xóa, sửa tệp video bị hỏng không phát được, và nhận cảnh báo trước khi điện thoại xóa hẳn một đoạn video.
+
+<b>KHÔI PHỤC VIDEO ĐÃ XÓA</b>
+Một lần quét tìm ở mọi nơi mà video đã xóa còn có thể nằm lại:
+• Thùng rác của điện thoại và của thư viện ảnh do các hãng điện thoại thêm vào, mỗi video kèm số ngày còn lại
+• Thư mục ẩn và bản sao do ứng dụng giữ: video trạng thái bạn đã xem, tệp phương tiện của ứng dụng nhắn tin, bộ nhớ đệm ứng dụng
+• Bản quay chưa hoàn tất mà camera chưa kịp lưu, sau khi hết pin hoặc ứng dụng camera bị đóng
+• Các mảnh thất lạc còn lại sau lỗi bộ nhớ
+• Quét sâu đọc cả tệp không có tên hoặc sai tên
+
+Nhấn vào một kết quả để phát, tua từng khung hình, lưu một khung hình tĩnh, chia sẻ, hoặc khôi phục tệp video bạn muốn. Lấy lại video đã xóa từ thùng rác điện thoại về đúng chỗ cũ trong thư viện chỉ với một lần nhấn. Phần còn lại được lưu vào thư mục Movies và hiện trong thư viện của bạn.
+
+<b>SỬA VIDEO KHÔNG PHÁT ĐƯỢC</b>
+Bản quay bị dừng vì hết pin, lỗi ứng dụng hay đầy bộ nhớ. Tệp tải về bị đứt. Bản sao dừng giữa chừng. Hình ảnh thường vẫn còn trong tệp: thứ bị mất là chỉ mục giúp trình phát biết cách đọc tệp. Ứng dụng dựng lại chỉ mục, để bạn sửa được tệp video thay vì mất nó.
+• Sửa tệp MP4 bị lỗi khi mất phần cuối: mọi phần còn nguyên được giữ lại và tệp được đóng đúng cách
+• Sửa video bị hỏng khi mất chỉ mục: ứng dụng học cài đặt camera của bạn từ một video không lỗi do cùng điện thoại quay, tìm từng khung hình và âm thanh trong tệp hỏng rồi dựng lại video
+• Kiểm tra tệp đã sửa thật sự phát được trước khi bạn lưu
+• Hỗ trợ MP4, MOV và 3GP từ điện thoại, camera hành động, camera hành trình và drone, H.264 và H.265
+• Tệp gốc của bạn không bao giờ bị thay đổi
+
+<b>ĐẾM NGƯỢC THÙNG RÁC VÀ CẢNH BÁO</b>
+Sau khoảng 30 ngày, điện thoại tự dọn sạch những video đã xóa. Ứng dụng hiện mọi thứ đang chờ ở đó với đồng hồ đếm ngược và trả về chỉ với một lần nhấn. Bật cảnh báo để nhận thông báo kèm hình của chính đoạn phim đó vài ngày trước khi bị xóa, và khi một bản quay bị ngắt. Tối đa một cảnh báo mỗi ngày, và có thể tắt từng loại.
+
+<b>KHÔI PHỤC VIDEO TỪ THẺ NHỚ SD</b>
+Quay bằng máy ảnh, camera hành trình, drone hay camera hành động? Cắm thẻ nhớ vào điện thoại bằng đầu đọc thẻ USB. Quét nhanh tìm video đã xóa; quét toàn bộ đọc từng sector và tìm được video kể cả khi thẻ đã bị format. Thẻ chỉ được đọc, không bao giờ bị ghi. Hỗ trợ thẻ SD và USB (FAT32 và exFAT).
+
+<b>RIÊNG TƯ NGAY TỪ THIẾT KẾ</b>
+• Mọi thứ diễn ra trên điện thoại của bạn: ứng dụng không có quyền truy cập internet, không tài khoản, không quảng cáo
+• Không tải lên gì, không thu thập gì
+• Những gì bạn khôi phục hay sửa vẫn là của bạn, trong chính thư viện của bạn
+
+<b>ĐIỀU BẠN CẦN BIẾT</b>
+• Phục hồi video đã xóa phụ thuộc vào những gì điện thoại còn giữ. Video đã xóa vĩnh viễn từ lâu và bị ghi đè thì không thể trở lại, và không ứng dụng nào hứa được điều đó.
+• Để tìm trên toàn bộ điện thoại, ứng dụng xin quyền truy cập tất cả tệp. Quyền này chỉ dùng để tìm kiếm và lưu những gì bạn khôi phục.
+• Video trong thư mục riêng của ứng dụng khác: trên Android 11 và 12 bạn cho phép một thư mục; trên Android mới hơn, công cụ hỗ trợ Shizuku miễn phí cấp quyền truy cập.
+• Sửa tệp không có chỉ mục cần một đoạn quay không lỗi bằng cùng điện thoại và cùng camera.
+
+Video Recovery miễn phí. Nếu ứng dụng đã giúp bạn lấy lại điều gì đó, một lượt đánh giá sẽ giúp người khác tìm thấy nó.
+
+Ứng dụng có giao diện Tiếng Việt, cùng English, Español, Português, Français, Deutsch, Italiano, Русский, Polski, Türkçe, العربية, Bahasa Indonesia, 日本語 và 한국어.

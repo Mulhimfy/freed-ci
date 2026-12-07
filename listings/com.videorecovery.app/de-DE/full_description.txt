@@ -1,0 +1,40 @@
+Gelöscht heißt selten weg. Gelöschte Videos wiederherstellen, Video reparieren und ein Papierkorb-Countdown in einer kostenlosen App: Hol Videos zurück, die du gelöscht hast, repariere beschädigte Videodateien, die nicht abspielen, und werde gewarnt, bevor dein Handy einen Clip endgültig löscht.
+
+<b>GELÖSCHTE VIDEOS WIEDERHERSTELLEN</b>
+Ein Scan durchsucht jeden Ort, an dem ein gelöschter Clip noch stecken kann:
+• Handy-Papierkorb und Galerie-Papierkörbe der Hersteller, jedes Video mit seinen Resttagen
+• Versteckte Ordner und Kopien von Apps: angesehene Video-Status, Medien aus Messenger-Apps, App-Caches
+• Unfertige Aufnahmen, die die Kamera nie gespeichert hat: Akku leer oder Kamera-App geschlossen
+• Fundstücke, die nach Speicherfehlern übrig blieben
+• Der Tiefenscan liest Dateien ohne Namen oder mit falschem Namen
+
+Tippe auf einen Fund, um ihn abzuspielen, Bild für Bild durchzugehen, ein Standbild zu speichern, zu teilen oder wiederherzustellen. Gelöschte Videos aus dem Handy-Papierkorb kommen mit einem Tippen zurück an ihren Platz in der Galerie. Alles andere wird im Ordner Movies gespeichert und erscheint in deiner Galerie.
+
+<b>DEFEKTES VIDEO REPARIEREN</b>
+Eine Aufnahme, gestoppt durch leeren Akku, Absturz oder vollen Speicher. Ein abgebrochener Download. Eine mittendrin abgebrochene Kopie. Das Bild ist meist noch in der Datei: Es fehlt der Index, der Playern sagt, wie sie es lesen. Die App baut ihn neu: Videodateien reparieren statt verlieren.
+• Beschädigte MP4 reparieren, wenn das Ende fehlt: Jeder vollständige Teil bleibt, die Datei wird sauber abgeschlossen
+• Kaputtes Video reparieren, wenn der Index fehlt: Die App lernt deine Kameraeinstellungen von einem intakten Video desselben Handys, findet jedes Bild und jeden Ton der defekten Datei und baut das Video neu
+• Prüft, ob die reparierte Datei wirklich abspielt, bevor du sie speicherst
+• Funktioniert mit MP4, MOV und 3GP von Handys, Action-Cams, Dashcams und Drohnen, H.264 und H.265
+• Deine Originaldatei wird nie verändert
+
+<b>PAPIERKORB-COUNTDOWN UND HINWEISE</b>
+Dein Handy leert seinen Papierkorb nach etwa 30 Tagen. Die App zeigt alles, was dort wartet, mit einem Live-Countdown und stellt es mit einem Tippen wieder her. Mit Hinweisen bekommst du ein paar Tage vor dem Löschen eine Benachrichtigung mit dem Bild des Clips, und wenn eine Aufnahme abbrach. Höchstens ein Hinweis pro Tag, jede Art lässt sich abschalten.
+
+<b>VIDEOS VON SD-KARTE WIEDERHERSTELLEN</b>
+Mit Kamera, Dashcam, Drohne oder Action-Cam gefilmt? Steck die Speicherkarte mit einem USB-Lesegerät an dein Handy. Der Schnellscan findet gelöschte Videos; der Vollscan liest jeden Sektor und findet sie selbst nach dem Formatieren der Karte. Die Karte wird nur gelesen, nie beschrieben. Funktioniert mit SD-Karten und USB-Sticks (FAT32 und exFAT).
+
+<b>PRIVAT VON GRUND AUF</b>
+• Alles passiert auf deinem Handy: kein Internetzugang, kein Konto, keine Werbung
+• Nichts wird hochgeladen, nichts wird gesammelt
+• Was du wiederherstellst oder reparierst, bleibt deins, in deiner Galerie
+
+<b>GUT ZU WISSEN</b>
+• Die Wiederherstellung hängt davon ab, was dein Handy noch aufbewahrt. Ein Video, das vor langer Zeit gelöscht und überschrieben wurde, kommt nicht zurück, und keine App kann das versprechen.
+• Für die Suche im ganzen Handy fragt die App nach Zugriff auf alle Dateien. Er dient nur zum Suchen und zum Speichern deiner Funde.
+• Videos in den eigenen Ordnern anderer Apps: Unter Android 11 und 12 erlaubst du einen Ordner; auf neueren Versionen gibt das kostenlose Hilfsprogramm Shizuku Zugriff.
+• Eine Datei ohne Index braucht zum Reparieren einen intakten Clip von demselben Handy und derselben Kamera.
+
+Video Recovery ist kostenlos. Hat die App dir etwas zurückgeholt, hilft eine Bewertung anderen, sie zu finden.
+
+Komplett auf Deutsch, außerdem auf English, Español, Português, Français, Italiano, Русский, Polski, Türkçe, العربية, Bahasa Indonesia, Tiếng Việt, 日本語 und 한국어.

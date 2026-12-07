@@ -1,0 +1,40 @@
+Deleted is rarely gone. Deleted video recovery, video repair and a trash countdown in one free app: recover videos you deleted, fix corrupted video files that won't play, and get a warning before your phone erases a clip for good.
+
+<b>RECOVER DELETED VIDEOS</b>
+One scan searches every place a deleted clip can still hide:
+• The phone's trash and the gallery recycle bins phone makers add, each video with the days it has left
+• Hidden folders and copies kept by apps: video statuses you watched, messaging app media, app caches
+• Unfinished recordings the camera never saved, after the battery died or the camera app closed
+• Lost and found pieces left after storage errors
+• Deep scan reads files with no name or the wrong one
+
+Tap a find to play it, scrub its frames, save a still frame, share it, or restore video files you want back. Restore deleted videos from the phone's trash straight back to where they were in your gallery, in one tap. Everything else is saved to the Movies folder and shows up in your gallery.
+
+<b>FIX VIDEOS THAT WON'T PLAY (VIDEO REPAIR)</b>
+A recording stopped by a dead battery, a crash or a full phone. A download that broke off. A copy that stopped halfway. The picture is usually still inside the file: what is missing is the index that tells players how to read it. The app rebuilds it, so you can repair video files instead of losing them.
+• Corrupt MP4 repair when the end is missing: every whole part is kept and the file is closed properly
+• Broken video repair when the index is missing: the app learns your camera's settings from a healthy video the same phone made, finds every frame and sound in the broken file and rebuilds the video
+• Checks the fixed file really plays before you save it
+• Works with MP4, MOV and 3GP from phones, action cams, dashcams and drones, H.264 and H.265
+• Your original file is never changed
+
+<b>PHONE TRASH COUNTDOWN AND ALERTS</b>
+Your phone empties its trash after about 30 days. The app shows everything waiting there with a live countdown and puts it back in one tap. Turn on alerts and you get a notification with the clip's own picture a few days before it is erased, and when a recording was cut short. At most one alert a day, and each kind can be turned off.
+
+<b>SD CARD VIDEO RECOVERY</b>
+Filmed on a camera, dashcam, drone or action cam? Plug the memory card into your phone with a USB card reader. Quick scan finds deleted videos; full scan reads every sector and finds videos even after the card was formatted. The card is only read, never written to. Works with SD cards and USB sticks (FAT32 and exFAT).
+
+<b>PRIVATE BY DESIGN</b>
+• Everything happens on your phone: the app has no internet access, no account and no ads
+• Nothing is uploaded, nothing is collected
+• What you recover or fix stays yours, in your own gallery
+
+<b>WHAT YOU NEED TO KNOW</b>
+• Recovery depends on what your phone still keeps. A video that was erased long ago and written over cannot come back, and no app can promise it.
+• To search the whole phone, the app asks for access to all files. It is used only to search and to save what you recover.
+• Videos inside other apps' own folders: on Android 11 and 12 you allow one folder; on newer Android the free Shizuku helper gives access.
+• Fixing a file with no index needs a healthy clip filmed with the same phone and camera.
+
+Video Recovery is free. If it brought something back for you, a rating helps other people find it.
+
+Works in English, Español, Português, Français, Deutsch, Italiano, Русский, Polski, Türkçe, العربية, Bahasa Indonesia, Tiếng Việt, 日本語 and 한국어.

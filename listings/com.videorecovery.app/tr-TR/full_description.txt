@@ -1,0 +1,40 @@
+Silinen her şey kaybolmaz. Silinen video kurtarma, video onarma ve çöp kutusu geri sayımı tek bir ücretsiz uygulamada: silinen videoları kurtarın, oynatılmayan bozuk video dosyalarını onarın ve telefonunuz bir klibi kalıcı olarak silmeden önce uyarı alın.
+
+<b>SİLİNEN VİDEOLARI KURTARMA</b>
+Silinen videoları geri getirme tek taramayla olur: tarama, silinen klibin hâlâ saklanabileceği her yere bakar:
+• Telefonun çöp kutusu ve telefon üreticilerinin eklediği galeri çöp kutuları, her videonun kalan gün sayısıyla
+• Gizli klasörler ve uygulamaların tuttuğu kopyalar: izlediğiniz video durumları, mesajlaşma uygulamalarının medyası, uygulama önbellekleri
+• Pil bittiğinde veya kamera uygulaması kapandığında kameranın kaydedemediği yarım kalan kayıtlar
+• Depolama hatalarından sonra kalan kayıp parçalar
+• Derin tarama, adı olmayan veya yanlış adlı dosyaları da okur
+
+Bulunan videoya dokunarak oynatın, karelerini gezin, tek bir kareyi kaydedin, paylaşın veya istediğiniz video dosyalarını geri yükleyin. Çöp kutusundan silinen videoları kurtarma tek dokunuştur: telefonun çöp kutusundaki videolar galerideki eski yerlerine geri döner. Diğer her şey Movies klasörüne kaydedilir ve galerinizde görünür.
+
+<b>OYNATILMAYAN VİDEOLARI ONARMA (VİDEO ONARMA)</b>
+Biten pil, çökme veya dolan hafıza yüzünden duran bir kayıt. Yarıda kesilen bir indirme. Yarıda kalmış bir kopya. Görüntü genellikle hâlâ dosyanın içindedir: eksik olan, oynatıcılara onu nasıl okuyacaklarını söyleyen dizindir. Uygulama bu dizini yeniden oluşturur, böylece video dosyalarını kaybetmek yerine onarabilirsiniz.
+• Sonu eksik bozuk MP4 onarma: sağlam her parça korunur ve dosya düzgünce kapatılır
+• Dizini eksik bozuk video onarma: uygulama, aynı telefonun çektiği sağlam bir videodan kameranızın ayarlarını öğrenir, bozuk dosyadaki her kareyi ve sesi bulur ve videoyu yeniden oluşturur
+• Kaydetmeden önce onarılan dosyanın gerçekten oynadığını kontrol eder
+• Telefon, aksiyon kamerası, araç kamerası ve dronlardan MP4, MOV ve 3GP ile çalışır, H.264 ve H.265
+• Orijinal dosyanız asla değiştirilmez
+
+<b>ÇÖP KUTUSU GERİ SAYIMI VE UYARILAR</b>
+Telefonunuz çöp kutusunu yaklaşık 30 gün sonra boşaltır. Uygulama orada bekleyen her şeyi canlı bir geri sayımla gösterir ve tek dokunuşla geri yükler. Uyarıları açın; video silinmeden birkaç gün önce o klibin kendi resmiyle bildirim alırsınız, bir kayıt yarıda kesildiğinde de. Günde en fazla bir uyarı gelir ve her tür ayrı ayrı kapatılabilir.
+
+<b>SD KARTTAN VİDEO KURTARMA</b>
+Kamera, araç kamerası, dron veya aksiyon kamerasıyla mı çektiniz? Hafıza kartını USB kart okuyucuyla telefonunuza takın. Hızlı tarama silinen videoları bulur; tam tarama her sektörü okur ve kart biçimlendirilmiş olsa bile videoları bulur. Kart yalnızca okunur, üzerine asla yazılmaz. SD kartlar ve USB bellekler ile çalışır (FAT32 ve exFAT).
+
+<b>EN BAŞTAN GİZLİLİK</b>
+• Her şey telefonunuzda olur: uygulamanın internet erişimi, hesabı ve reklamı yoktur
+• Hiçbir şey yüklenmez, hiçbir şey toplanmaz
+• Kurtardığınız veya onardığınız her şey sizindir, kendi galerinizde kalır
+
+<b>BİLMENİZ GEREKENLER</b>
+• Kurtarma, telefonunuzun hâlâ neyi tuttuğuna bağlıdır. Uzun zaman önce silinmiş ve üzerine yazılmış bir video geri gelemez ve hiçbir uygulama bunu vaat edemez.
+• Tüm telefonda arama yapmak için uygulama tüm dosyalara erişim ister. Bu izin yalnızca aramak ve kurtardıklarınızı kaydetmek için kullanılır.
+• Başka uygulamaların kendi klasörlerindeki videolar: Android 11 ve 12'de tek bir klasöre izin verirsiniz; daha yeni Android sürümlerinde ücretsiz Shizuku yardımcısı erişim sağlar.
+• Dizini olmayan bir dosyayı onarmak için aynı telefon ve kamerayla çekilmiş sağlam bir klip gerekir.
+
+Video Recovery ücretsiz bir video kurtarma programıdır. Size bir şeyi geri getirdiyse, puanınız başkalarının da onu bulmasına yardımcı olur.
+
+Uygulama tamamen Türkçe. Diğer diller: English, Español, Português, Français, Deutsch, Italiano, Русский, Polski, العربية, Bahasa Indonesia, Tiếng Việt, 日本語 ve 한국어.

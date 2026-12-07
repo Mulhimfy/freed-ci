@@ -1,0 +1,40 @@
+Usunięte rzadko znika na zawsze. Odzyskiwanie usuniętych filmów, naprawa wideo i odliczanie kosza w jednej darmowej aplikacji: odzyskaj usunięte filmy, napraw uszkodzone pliki wideo, które się nie odtwarzają, i dostań ostrzeżenie, zanim telefon usunie nagranie na zawsze.
+
+<b>ODZYSKIWANIE USUNIĘTYCH FILMÓW</b>
+Odzyskiwanie filmów z telefonu to jedno skanowanie, które przeszukuje każde miejsce, gdzie usunięty film może się jeszcze ukrywać:
+• Kosz telefonu i kosze galerii dodawane przez producentów telefonów, przy każdym filmie liczba dni, które mu zostały
+• Ukryte foldery i kopie trzymane przez aplikacje: obejrzane statusy wideo, multimedia z komunikatorów, pamięć podręczna aplikacji
+• Niedokończone nagrania, których aparat nie zapisał, gdy rozładowała się bateria lub zamknęła się aplikacja aparatu
+• Fragmenty zachowane po błędach pamięci
+• Głębokie skanowanie odczytuje pliki bez nazwy lub z błędną nazwą
+
+Dotknij znaleziska, aby je odtworzyć, przejrzeć klatki, zapisać pojedynczą klatkę, udostępnić je albo przywrócić pliki wideo, które chcesz odzyskać. Usunięte filmy z kosza telefonu wracają jednym dotknięciem na swoje miejsce w galerii. Wszystko inne trafia do folderu Movies i pojawia się w galerii.
+
+<b>NAPRAWA FILMÓW, KTÓRE SIĘ NIE ODTWARZAJĄ</b>
+Nagranie przerwane przez rozładowaną baterię, awarię lub pełną pamięć. Pobieranie, które się urwało. Kopia zatrzymana w połowie. Obraz zwykle wciąż jest w pliku: brakuje indeksu, który mówi odtwarzaczom, jak go czytać. Aplikacja go odbudowuje, więc możesz naprawić plik wideo, zamiast go stracić.
+• Naprawa uszkodzonych plików MP4 bez końcówki: każda cała część zostaje zachowana, a plik jest poprawnie zamykany
+• Naprawa uszkodzonego wideo bez indeksu: aplikacja poznaje ustawienia Twojego aparatu ze sprawnego filmu nagranego tym samym telefonem, znajduje każdą klatkę i dźwięk w uszkodzonym pliku i odbudowuje film
+• Sprawdza, czy naprawiony plik naprawdę się odtwarza, zanim go zapiszesz
+• Działa z MP4, MOV i 3GP z telefonów, kamer sportowych, wideorejestratorów i dronów, H.264 i H.265
+• Oryginalny plik nigdy nie jest zmieniany
+
+<b>ODLICZANIE KOSZA I POWIADOMIENIA</b>
+Telefon opróżnia kosz po około 30 dniach. Aplikacja pokazuje wszystko, co tam czeka, z odliczaniem na żywo i przywraca to jednym dotknięciem. Włącz powiadomienia, a kilka dni przed usunięciem dostaniesz powiadomienie z kadrem z tego filmu, a także wtedy, gdy nagranie zostało urwane. Najwyżej jedno powiadomienie dziennie, a każdy rodzaj można wyłączyć.
+
+<b>ODZYSKIWANIE WIDEO Z KARTY SD</b>
+Nagrywasz aparatem, wideorejestratorem, dronem lub kamerą sportową? Podłącz kartę pamięci do telefonu przez czytnik kart USB. Szybkie skanowanie znajduje usunięte filmy; pełne skanowanie odczytuje każdy sektor i znajduje filmy nawet po sformatowaniu karty. Karta jest tylko odczytywana, nic nie jest na niej zapisywane. Działa z kartami SD i pendrive'ami (FAT32 i exFAT).
+
+<b>PRYWATNOŚĆ OD PODSTAW</b>
+• Wszystko dzieje się na Twoim telefonie: aplikacja nie ma dostępu do internetu, konta ani reklam
+• Nic nie jest wysyłane, nic nie jest zbierane
+• To, co odzyskasz lub naprawisz, zostaje Twoje, w Twojej galerii
+
+<b>CO WARTO WIEDZIEĆ</b>
+• Odzyskanie zależy od tego, co telefon jeszcze przechowuje. Film usunięty dawno temu i nadpisany nie wróci i żadna aplikacja nie może tego obiecać.
+• Aby przeszukać cały telefon, aplikacja prosi o dostęp do wszystkich plików. Służy on tylko do szukania i zapisywania tego, co odzyskasz.
+• Filmy w folderach innych aplikacji: na Androidzie 11 i 12 zezwalasz na dostęp do jednego folderu; w nowszych wersjach Androida dostęp daje darmowy pomocnik Shizuku.
+• Naprawa pliku bez indeksu wymaga sprawnego nagrania z tego samego telefonu i aparatu.
+
+Video Recovery jest darmowa. Jeśli coś Ci odzyskała, ocena pomoże innym ją znaleźć.
+
+Aplikacja jest w całości po polsku. Działa też w językach: English, Español, Português, Français, Deutsch, Italiano, Русский, Türkçe, العربية, Bahasa Indonesia, Tiếng Việt, 日本語 i 한국어.
