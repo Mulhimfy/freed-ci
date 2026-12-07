@@ -1,0 +1,66 @@
+name: Play listing graphics
+
+# Localized phone screenshots + feature graphic for any app of the developer account. The art is public store
+# art: a tar of <art language>/{01_*.jpg ... feature.jpg} published as a GitHub release asset of a Mulhimfy repo.
+# Signs in keylessly like play.yml (GitHub OIDC -> Workload Identity Federation -> play-api).
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Android package name
+        required: true
+      art_url:
+        description: 'https://github.com/Mulhimfy/<repo>/releases/download/<tag>/<file>.tar'
+        required: true
+      map:
+        description: 'art language = Play locales, e.g. "es=es-419,es-ES,es-US pt=pt-BR,pt-PT de=de-DE"'
+        required: true
+      action:
+        description: 'check = validate the plan, change nothing · push = replace graphics and commit'
+        type: choice
+        options: [check, push]
+        default: check
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency: google-play
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch art
+        env:
+          ART_URL: ${{ inputs.art_url }}
+        run: |
+          case "$ART_URL" in
+            https://github.com/Mulhimfy/*/releases/download/*.tar) ;;
+            *) echo "art_url must be a Mulhimfy release asset (.tar)"; exit 1 ;;
+          esac
+          mkdir -p "$RUNNER_TEMP/art"
+          curl -fsSL "$ART_URL" | tar xf - -C "$RUNNER_TEMP/art" --wildcards '*.jpg' '*.png'
+          find "$RUNNER_TEMP/art" -type f | wc -l
+      - uses: google-github-actions/auth@v2
+        id: gcp
+        with:
+          workload_identity_provider: projects/897971838089/locations/global/workloadIdentityPools/github/providers/freed
+          service_account: play-api@project-c649043d-4bc1-42f8-9b8.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/androidpublisher
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Graphics (${{ inputs.action }})
+        run: node tool/images.mjs
+        env:
+          PLAY_TOKEN: ${{ steps.gcp.outputs.access_token }}
+          PACKAGE: ${{ inputs.package }}
+          ART_DIR: ${{ runner.temp }}/art
+          MAP: ${{ inputs.map }}
+          ACTION: ${{ inputs.action }}
