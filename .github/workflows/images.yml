@@ -15,6 +15,10 @@ on:
       map:
         description: 'art language = Play locales, e.g. "es=es-419,es-ES,es-US pt=pt-BR,pt-PT de=de-DE"'
         required: true
+      slots:
+        description: 'optional Play locales that also get slots/tablet7 + slots/tablet10 as 7" and 10" tablet shots, e.g. "en-US"'
+        required: false
+        default: ''
       action:
         description: 'check = validate the plan, change nothing · push = replace graphics and commit'
         type: choice
@@ -66,3 +70,4 @@ jobs:
           ART_DIR: ${{ runner.temp }}/art
           MAP: ${{ inputs.map }}
           ACTION: ${{ inputs.action }}
+          SLOTS: ${{ inputs.slots }}
