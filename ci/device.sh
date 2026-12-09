@@ -108,6 +108,40 @@ for i in 2 3 4; do
     sleep 15
   fi
 done
+# 6. Settings → Send feedback (Android): sheet, Send off under 2 characters, keyboard, Worker reachable, back closes it.
+#    No note is sent: the reach check posts an empty note, which the Worker refuses with 400.
+devtools
+f=$(probe feedbackOpen)
+if [ "$(jget "$f" sheet)" = True ]; then
+  res PASS "Settings → Send feedback opens its sheet" "title $(jget "$f" title), autofocus $(jget "$f" focused)"
+  [ "$(jget "$f" offWhenEmpty)" = True ] && [ "$(jget "$f" offAtOne)" = True ] && [ "$(jget "$f" onAtTwo)" = True ] \
+    && res PASS "Send needs 2 characters" || res FAIL "Send needs 2 characters" "$f"
+  shot 6-feedback
+  h0=$(jget "$f" h)
+  adb shell input tap "$(jget "$f" x)" "$(jget "$f" y)"; sleep 3
+  adb shell input text "fromkeys"; sleep 2
+  k=$(probe feedbackKb)
+  shot 7-feedback-keyboard
+  h1=$(jget "$k" h); b1=$(jget "$k" bottom)
+  ime=$(adb shell dumpsys input_method 2>/dev/null | grep -c "mInputShown=true")
+  if [ "$ime" = 0 ]; then
+    res INFO "keyboard lifts the sheet: no soft keyboard shown on this emulator" "viewport $h0 -> $h1"
+  elif [ -n "$h1" ] && [ "$h1" != None ] && [ "$h1" -lt "$h0" ] 2>/dev/null && [ "$b1" -le "$h1" ] 2>/dev/null; then
+    res PASS "keyboard lifts the sheet" "viewport $h0 -> $h1, sheet bottom $b1, top $(jget "$k" top)"
+  else
+    res FAIL "keyboard lifts the sheet" "viewport $h0 -> $h1, sheet bottom $b1"
+  fi
+  case "$(jget "$k" value)" in *fromkeys*) res PASS "typed keys land in the note" ;; *) res FAIL "typed keys land in the note" "$(jget "$k" value)" ;; esac
+  w=$(probe feedbackReach)
+  case "$w" in *'"app-feedback":"400'*'"feedback":"400'*) res PASS "feedback Worker reachable from the WebView (both hosts)" "$w" ;; *) res FAIL "feedback Worker reachable from the WebView (both hosts)" "$w" ;; esac
+  # The first back may only hide the keyboard; a back on the bare title would close the app.
+  adb shell input keyevent KEYCODE_BACK; sleep 2
+  [ "$(probe sheetOpen)" = true ] && { adb shell input keyevent KEYCODE_BACK; sleep 2; }
+  [ "$(probe sheetOpen)" = false ] && res PASS "back closes the feedback sheet" || res FAIL "back closes the feedback sheet"
+else
+  res FAIL "Settings → Send feedback opens its sheet" "$f"
+fi
+
 alive && res PASS "still running at the end" || res FAIL "still running at the end"
 
 # 6. Logcat: crashes, ANRs, missing classes, page errors

@@ -53,6 +53,55 @@ const PROBES = {
     const r = b.getBoundingClientRect();
     return { x: Math.round((r.left + r.width / 2) * devicePixelRatio), y: Math.round((r.top + r.height / 2) * devicePixelRatio) };
   })()`,
+
+  // Title → Settings → Send feedback: the sheet, its autofocus, Send off until 2 characters, the note field's centre.
+  feedbackOpen: `(async () => {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const out = {};
+    const gear = document.querySelector('button[aria-label="Settings"]');
+    if (!gear) return { error: 'no Settings button' };
+    gear.click(); await wait(700);
+    const entry = document.querySelector('.fb-btn');
+    out.entry = !!entry;
+    if (!entry) return out;
+    entry.click(); await wait(700);
+    const ta = document.querySelector('.sheet.fb textarea'), send = document.querySelector('.sheet.fb .fb-cta .btn-primary');
+    out.sheet = !!(ta && send && document.querySelector('.sheet.fb input[type=email]'));
+    if (!out.sheet) return out;
+    out.title = document.querySelector('.sheet.fb .t-title')?.textContent;
+    out.focused = document.activeElement === ta;
+    out.offWhenEmpty = send.disabled;
+    ta.value = ' a '; ta.dispatchEvent(new Event('input'));
+    out.offAtOne = send.disabled;
+    ta.value = 'ok'; ta.dispatchEvent(new Event('input'));
+    out.onAtTwo = !send.disabled;
+    const r = ta.getBoundingClientRect(), s = document.querySelector('.sheet.fb').getBoundingClientRect();
+    Object.assign(out, { x: Math.round((r.left + r.width / 2) * devicePixelRatio), y: Math.round((r.top + r.height / 2) * devicePixelRatio), h: innerHeight, bottom: Math.round(s.bottom) });
+    return out;
+  })()`,
+
+  // With the keyboard up: the WebView shrinks, the sheet stays above it and typed keys land in the note.
+  feedbackKb: `(() => {
+    const ta = document.querySelector('.sheet.fb textarea'), s = document.querySelector('.sheet.fb');
+    if (!ta || !s) return { sheet: false };
+    const r = s.getBoundingClientRect();
+    return { sheet: true, h: innerHeight, bottom: Math.round(r.bottom), top: Math.round(r.top), value: ta.value, focused: document.activeElement === ta };
+  })()`,
+
+  sheetOpen: '!!document.querySelector(".sheet")',
+
+  // The Worker answers from the WebView (CORS); an empty note is refused (400) so nothing reaches the inbox.
+  feedbackReach: `(async () => {
+    const out = {};
+    for (const u of ['https://app-feedback.mulhimfy.workers.dev/v1/feedback', 'https://feedback.ayahreel.com/v1/feedback']) {
+      const k = u.split('/')[2].split('.')[0];
+      try {
+        const r = await fetch(u, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ app: 'freed', v: 'ci', os: 'ci', lang: 'en', msg: '', contact: '' }) });
+        out[k] = r.status + ' ' + (await r.text()).slice(0, 60);
+      } catch (e) { out[k] = 'ERR ' + String((e && e.message) || e).slice(0, 60); }
+    }
+    return out;
+  })()`,
 };
 
 const name = process.argv[2];
