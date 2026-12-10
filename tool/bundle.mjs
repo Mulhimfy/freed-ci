@@ -43,10 +43,20 @@ await api('PUT', `/edits/${edit}/tracks/${TRACK}`, {
   track: TRACK,
   releases: [{ versionCodes: [String(code)], status: 'completed', releaseNotes: [{ language: 'en-US', text: notes }] }],
 });
-await api('POST', `/edits/${edit}:validate`);
+// When the app has Console changes waiting (or managed publishing is on), Play refuses to send an API edit for
+// review by itself and asks for changesNotSentForReview=true: then commit without sending, and the release waits
+// in Publishing overview to be sent together with those changes.
+let hold = '';
+try {
+  await api('POST', `/edits/${edit}:validate`);
+} catch (e) {
+  if (!String(e.message).includes('changesNotSentForReview')) throw e;
+  hold = '?changesNotSentForReview=true';
+  await api('POST', `/edits/${edit}:validate${hold}`);
+}
 console.log('validated');
-await api('POST', `/edits/${edit}:commit`);
-console.log('committed');
+await api('POST', `/edits/${edit}:commit${hold}`);
+console.log(hold ? 'committed, NOT sent for review: send it from Publishing overview in the Console' : 'committed');
 
 // The release is committed above; the read-back below only reports it. A Google hiccup here (e.g. a 503
 // on the read-only edit) must not turn a good upload red, so it is a warning, not a failure.
