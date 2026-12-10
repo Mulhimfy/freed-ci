@@ -51,10 +51,9 @@ try {
   await api('POST', `/edits/${edit}:validate`);
 } catch (e) {
   if (!String(e.message).includes('changesNotSentForReview')) throw e;
-  hold = '?changesNotSentForReview=true';
-  await api('POST', `/edits/${edit}:validate${hold}`);
+  hold = '?changesNotSentForReview=true'; // only :commit takes it; its own checks run there
 }
-console.log('validated');
+console.log(hold ? 'validate asks to hold the review; committing with changesNotSentForReview' : 'validated');
 await api('POST', `/edits/${edit}:commit${hold}`);
 console.log(hold ? 'committed, NOT sent for review: send it from Publishing overview in the Console' : 'committed');
 
