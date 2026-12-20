@@ -1,6 +1,6 @@
 // Localized store graphics for any app of the developer account, through the Play Developer API.
 // ART_DIR holds one folder per art language (es, pt, ...) with the phone screenshots (sorted by name:
-// 01_*.jpg, 02_*.jpg, ...) and feature.jpg. MAP says which Play locales each art language fills:
+// 01_*.jpg, 02_*.jpg, ...) and an optional feature.jpg (left out = the live feature graphic stays). MAP says which Play locales each art language fills:
 //   "es=es-419,es-ES,es-US pt=pt-BR,pt-PT de=de-DE"
 // For each locale: replace phoneScreenshots (upload order = store order) and featureGraphic, then commit.
 // Optional SLOTS = Play locales (e.g. "en-US") that also get ART_DIR/slots/tablet7 -> sevenInchScreenshots and
@@ -32,8 +32,9 @@ const plan = MAP.split(/\s+/).filter(Boolean).map((pair) => {
   const files = readdirSync(dir).sort();
   const shots = files.filter((f) => /^\d+.*\.(jpg|png)$/.test(f)).map((f) => `${dir}/${f}`);
   const feature = files.find((f) => /^feature\.(jpg|png)$/.test(f));
-  if (shots.length < 2 || shots.length > 8 || !feature) throw new Error(`${art}: need 2-8 shots + feature, have ${files.join(' ')}`);
-  return { art, locs: locs.split(','), shots, feature: `${dir}/${feature}` };
+  // feature.jpg/png is optional: without it the live feature graphic stays.
+  if (shots.length < 2 || shots.length > 8) throw new Error(`${art}: need 2-8 shots, have ${files.join(' ')}`);
+  return { art, locs: locs.split(','), shots, feature: feature ? `${dir}/${feature}` : '' };
 });
 
 const slotKinds = [['tablet7', 'sevenInchScreenshots'], ['tablet10', 'tenInchScreenshots']]
@@ -61,10 +62,12 @@ for (const p of plan) {
   for (const loc of p.locs) {
     await api('DELETE', `/edits/${edit}/listings/${loc}/phoneScreenshots`);
     for (const f of p.shots) await upload(`/edits/${edit}/listings/${loc}/phoneScreenshots`, f);
-    await api('DELETE', `/edits/${edit}/listings/${loc}/featureGraphic`);
-    await upload(`/edits/${edit}/listings/${loc}/featureGraphic`, p.feature);
+    if (p.feature) {
+      await api('DELETE', `/edits/${edit}/listings/${loc}/featureGraphic`);
+      await upload(`/edits/${edit}/listings/${loc}/featureGraphic`, p.feature);
+    }
     const got = (await api('GET', `/edits/${edit}/listings/${loc}/phoneScreenshots`)).images ?? [];
-    console.log(`  ${loc}: ${got.length} phone shots + feature graphic`);
+    console.log(`  ${loc}: ${got.length} phone shots${p.feature ? ' + feature graphic' : ' (feature graphic kept)'}`);
   }
 }
 for (const loc of slotLocs) {
