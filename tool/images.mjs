@@ -75,6 +75,14 @@ for (const loc of slotLocs) {
     console.log(`  ${loc}: ${got.length} ${type}`);
   }
 }
-await api('POST', `/edits/${edit}:validate`);
-await api('POST', `/edits/${edit}:commit`);
-console.log('committed');
+// Console changes waiting (or managed publishing on): Play refuses to send an API edit for review by itself and
+// asks for changesNotSentForReview=true (only :commit takes it). Then the graphics wait in Publishing overview.
+let hold = '';
+try {
+  await api('POST', `/edits/${edit}:validate`);
+} catch (e) {
+  if (!String(e.message).includes('changesNotSentForReview')) throw e;
+  hold = '?changesNotSentForReview=true';
+}
+await api('POST', `/edits/${edit}:commit${hold}`);
+console.log(hold ? 'committed, NOT sent for review: send it from Publishing overview in the Console' : 'committed');
