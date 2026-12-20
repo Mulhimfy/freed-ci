@@ -21,6 +21,9 @@ on:
       only:
         description: Samples for one type only (CRASH or APPLICATION_NOT_RESPONDING), empty = both
         default: ''
+      byversion:
+        description: '1 = rates and each issue''s reports per versionCode (28 days)'
+        default: ''
 
 permissions:
   contents: read
@@ -53,6 +56,7 @@ jobs:
           LINES: ${{ inputs.lines }}
           TOP: ${{ inputs.top }}
           ONLY: ${{ inputs.only }}
+          BYVERSION: ${{ inputs.byversion }}
           OUT: ${{ runner.temp }}/out
       - name: Seal
         env:
